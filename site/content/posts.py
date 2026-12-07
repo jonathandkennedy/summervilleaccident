@@ -1766,9 +1766,33 @@ faq_ld(p16, 'Questions Goose Creek Residents Ask About Falls on Federal Property
 # of the page copy. The title and description are the draft's own. The draft's Google Doc carried its own photos, the
 # cover and one each above H2s 2, 4 and 5, with alt text set in each Canva design. The cover's alt text is hero_caption,
 # and the three in-article photos are listed in images.json under this post's slug.
-# The source check against the statutes and opinions is still running, and its corrections and the full source list
-# follow in the next commit.
+# Title 38 Chapter 77 (38-77-30, 140, 142, 150, 160 and 340), 56-5-1230, 56-5-1260, 56-9-350, 15-7-30, 15-38-15,
+# 15-3-530, 49 U.S.C. 30106, the eleven opinions, the Census geocoder, the airport's ground transportation page, SCDMV's
+# collision report page and the Charleston and Dorchester courthouse listings were checked against the sources below on
+# December 7. No date, court, dollar figure, quote or outcome was wrong. Twelve passages were tightened to match their
+# sources. 38-77-160 bars a consent-to-settle clause and says "at-fault party". The insured definition in 38-77-30(7)
+# has a fifth entry, the personal representative, and covers relatives of the spouse. The $50,000 minimum is for two or
+# more people hurt in one crash. The named insured makes the 38-77-340 declaration. The crash county is one proper
+# venue under 15-7-30, not the only one. Passmore stated the negligent entrustment theory and found it did not apply.
+# Jackson v. Price lists a habit of drinking and a likelihood of driving while intoxicated. The Evans son had moved out
+# and shared a house. Gause found enough evidence to send the family purpose question to the jury, and it barred
+# punitive damages against the parent only, since the son had been dismissed, so the H4 no longer says they stay with
+# the driver. Knight's facts differ from the post's example (the named insured sought UIM after her excluded husband
+# died on his own motorcycle), and the post cites it only for enforcing the exclusion. Passmore, Jackson and Nelson
+# predate the sccourts.org archive, so their links go to Harvard's Caselaw Access Project copy of the official reports.
+# Kittredge, Gause, Smithers, Firebird and Passmore join the grammar dictionary.
 WALLS = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/28012.pdf"
+WILLIAMS_GEICO = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27435.pdf"
+KNIGHT = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/28028.pdf"
+EVANS = "https://www.sccourts.org/media/opinions/HTMLFiles/COA/4161.htm"
+GAUSE = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27261.pdf"
+PASSMORE = "https://static.case.law/sc/275/html/0618-01.html"
+LYDIA_COA = "https://www.sccourts.org/media/opinions/HTMLFiles/COA/3256.htm"
+LYDIA_SC = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/25675.htm"
+JACKSON_PRICE = "https://static.case.law/sc/288/html/0377-01.html"
+NELSON = "https://static.case.law/sc/303/html/0243-01.html"
+JAMES_KELLY = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/26447.htm"
+CHS_GROUND = "https://iflychs.com/passengers/ground-transportation/"
 USC_30106 = "https://www.law.cornell.edu/uscode/text/49/30106"
 p17 = post(hero_image='talk-to-a-north-charleston-car-accident-lawyer-about-the-owners-policy.jpg',
      hero_caption="One person handing a set of car keys to another person in a parking lot",
@@ -1824,14 +1848,14 @@ p17 = post(hero_image='talk-to-a-north-charleston-car-accident-lawyer-about-the-
          "<h3>The Family Purpose Doctrine for a Parent's Car</h3>"
          "<p>South Carolina is one of a limited number of states that applies this doctrine. Under Gause v. Smithers, decided June 5, 2013, the injured person must prove the defendant is the head of the family. The defendant must also own, maintain or furnish the car. The Supreme Court said the doctrine grows out of agency law, and whether it applies is usually a jury question.</p>"
          "<h4>Adult Children Living at Home Can Count</h4>"
-         "<p>The driver in Gause was a 25-year-old son living in a broken-down motor home beside his father's house. The Firebird was titled in the father's name, and the father paid its taxes and kept a set of keys. He let his son use it because he and his wife were tired of driving him around. That was enough for a jury.</p>"
+         "<p>The driver in Gause was a 25-year-old son living in a broken-down motor home beside his father's house. The Firebird was titled in the father's name, and the father paid its taxes and kept a set of keys. He let his son use it because he and his wife were tired of driving him around. That was enough to send the question to a jury.</p>"
          "<h4>A Title in a Parent's Name Is Not Enough</h4>"
-         "<p>In Evans, a truck was titled in a mother's name because her son was 17 when he bought it. The son paid most of the price, covered gas and upkeep, and lived on his own. The Court of Appeals affirmed summary judgment for the mother. A Charleston Southern University student driving a car a parent bought for family use presents a different set of facts.</p>"
-         "<h4>Punitive Damages Stay With the Driver</h4>"
+         "<p>In Evans, a truck was titled in a mother's name because her son was 17 when he bought it. The son paid most of the price, covered gas and upkeep, and had moved out of his mother's home. The Court of Appeals affirmed summary judgment for the mother. A Charleston Southern University student driving a car a parent bought for family use presents a different set of facts.</p>"
+         "<h4>No Punitive Damages Against the Parent</h4>"
          "<p>Gause drew one more line. The jury awarded $40,000 in punitive damages against the father, and the Supreme Court reversed that award. It declined to be the first state to allow punitive damages against a parent under this doctrine. The actual damages against the father stood.</p>"
          "<h3>Negligent Entrustment When the Owner Knew Better</h3>"
-         "<p>This claim targets the owner's own carelessness in handing over the keys. In American Mutual Fire Insurance Co. v. Passmore in 1981, the Supreme Court recognized liability for an owner who negligently entrusts a vehicle to another. The Court of Appeals adopted a Restatement rule in Lydia v. Horton in 2000, but the Supreme Court reversed in 2003 without adopting it. These facts tend to drive an entrustment claim.</p>"
-         "<ul><li>The owner knew the borrower drank and was likely to drive impaired, the pattern in Jackson v. Price in 1986.</li><li>The owner knew the borrower had no valid license.</li><li>The borrower was young or new behind the wheel, and the owner knew it.</li><li>The owner knew about earlier wrecks or a habit of reckless driving.</li></ul>"
+         "<p>This claim targets the owner's own carelessness in handing over the keys. In American Mutual Fire Insurance Co. v. Passmore in 1981, the Supreme Court said an owner who negligently entrusts a vehicle to another can be held liable. The Court of Appeals adopted a Restatement rule in Lydia v. Horton in 2000, but the Supreme Court reversed in 2003 without adopting it. These facts tend to drive an entrustment claim.</p>"
+         "<ul><li>The owner knew the borrower had a habit of drinking and was likely to drive while intoxicated, the elements listed in Jackson v. Price in 1986.</li><li>The owner knew the borrower had no valid license.</li><li>The borrower was young or new behind the wheel, and the owner knew it.</li><li>The owner knew about earlier wrecks or a habit of reckless driving.</li></ul>"
          "<p>Each one turns on what the owner actually knew, and owners rarely volunteer it. Texts, old tickets and witness accounts are how that knowledge gets proven. How strong the claim is depends on proof a lawyer has to gather and test.</p>"
          "<h2>Rental Cars From Charleston International Airport and the Graves Amendment</h2>"
          "<p>Hit by a rental car? The rental company is usually not liable just because it owns the car. A federal law, 49 U.S.C. 30106, bars state-law claims against a rental or leasing business merely for being the owner. That protection holds only when the company itself committed no negligence or criminal wrongdoing. So a company that rented out a car with a known brake problem can still face a claim.</p>"
@@ -1862,7 +1886,29 @@ p17 = post(hero_image='talk-to-a-north-charleston-car-accident-lawyer-about-the-
          "<p>Tara L. Frost and Jack C. Frost meet clients at 128 Linwood Lane, Summerville, SC 29483. Call Frost First at " + TEL + ", day or night, for a free consultation.</p>"
          f"<p>Would you rather write first? Send the crash date, the plate number and the owner's name through the <a href=\"[[contact]]\">contact page</a>. No lawyer can promise how an insurer or a jury will respond, but the policies get read before anyone guesses.</p>"
      ),
-     sources=[("S.C. Code §§ 38-77-30, 38-77-140, 38-77-142, 38-77-150, 38-77-160 and 38-77-340 (insureds, minimum limits, permissive users, UM and UIM coverage, named-driver exclusions)", CODE_38_77, False)],
+     sources=[("S.C. Code §§ 38-77-30, 38-77-140, 38-77-142, 38-77-150, 38-77-160 and 38-77-340 (insureds, minimum limits, permissive users, UM and UIM coverage, named-driver exclusions)", CODE_38_77, False),
+              ("S.C. Code §§ 56-5-1230 and 56-5-1260 (duties after a crash)", CODE_56_5, False),
+              ("S.C. Code § 56-9-350 (insurance verification form)", CODE_56_9, False),
+              ("S.C. Code § 15-7-30 (venue)", CODE_15_7, False),
+              ("S.C. Code § 15-38-15 (fault shared among several parties)", CODE_15_38, False),
+              ("S.C. Code § 15-3-530 (filing deadlines)", CODE_15_3, False),
+              ("49 U.S.C. § 30106 (rented or leased vehicles)", USC_30106, False),
+              ("Williams v. Government Employees Insurance Co., S.C. Sup. Ct. Op. No. 27435 (2014)", WILLIAMS_GEICO, False),
+              ("Nationwide Mutual Fire Insurance Co. v. Walls, S.C. Sup. Ct. Op. No. 28012 (2021)", WALLS, False),
+              ("Nationwide Insurance Co. of America v. Knight, S.C. Sup. Ct. Op. No. 28028 (2021)", KNIGHT, False),
+              ("Evans v. Stewart, S.C. Ct. App. Op. No. 4161 (2006)", EVANS, False),
+              ("Gause v. Smithers, S.C. Sup. Ct. Op. No. 27261 (2013)", GAUSE, False),
+              ("American Mutual Fire Insurance Co. v. Passmore, 275 S.C. 618 (1981)", PASSMORE, False),
+              ("Lydia v. Horton, S.C. Ct. App. Op. No. 3256 (2000)", LYDIA_COA, False),
+              ("Lydia v. Horton, S.C. Sup. Ct. Op. No. 25675 (2003)", LYDIA_SC, False),
+              ("Jackson v. Price, 288 S.C. 377 (Ct. App. 1986)", JACKSON_PRICE, False),
+              ("Nelson v. Concrete Supply Co., 303 S.C. 243 (1991)", NELSON, False),
+              ("James v. Kelly Trucking Co., S.C. Sup. Ct. Op. No. 26447 (2008)", JAMES_KELLY, False),
+              ("Charleston International Airport, ground transportation", CHS_GROUND, False),
+              ("Census Bureau Geocoder", CENSUS_GEOCODER, False),
+              ("SCDMV, collision reports", DMV_REPORTS, False),
+              ("S.C. Judicial Branch, Charleston County courthouse", SCCOURTS_CHARLESTON, False),
+              ("S.C. Judicial Branch, Dorchester County courthouse", SCCOURTS_DORCHESTER, False)],
      related=[CARP, CARP + "/uninsured-motorist-coverage-in-south-carolina", CHS + "/north-charleston-personal-injury-lawyers",
               "hit-by-an-uninsured-driver-in-goose-creek-your-own-policy-may-be-the-answer"])
 faq_ld(p17, 'Questions North Charleston Drivers Ask About Borrowed-Car Crashes')
