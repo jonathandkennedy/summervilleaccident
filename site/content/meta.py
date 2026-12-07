@@ -77,4 +77,8 @@ META = {
     # keyphrase | CTA form.
     "can-a-goose-creek-slip-and-fall-lawyer-help-after-a-fall-on-federal-property": ("Goose Creek Slip and Fall Lawyer | See the 2-Year Rule",
         "Fell at the Navy Exchange or a post office? A Goose Creek slip and fall lawyer explains the federal claim form, the 2-year deadline and who pays. Call now."),
+    # December 7, 2026 post. The title and description are the draft's own metadata, and the title is in the
+    # keyphrase | CTA form.
+    "can-a-north-charleston-car-accident-lawyer-go-after-the-owner-when-the-driver-who-hit-you-borrowed-the-car": ("North Charleston Car Accident Lawyer | Ask Who Pays",
+        "Hit by someone driving another person's car? A North Charleston car accident lawyer explains the owner's policy, excluded drivers and rentals. Call today."),
 }
