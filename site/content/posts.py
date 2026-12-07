@@ -1759,3 +1759,156 @@ p16 = post(hero_image='call-a-goose-creek-slip-and-fall-lawyer-before-the-federa
               ("S.C. Judicial Branch, Berkeley County courthouse", SCCOURTS_BERKELEY, False)],
      related=[SLIPP, SLIPP + "/retail-slip-and-fall-lawyers-in-summerville", BERK + "/goose-creek-car-accident-lawyers", "who-can-a-moncks-corner-slip-and-fall-lawyer-hold-liable-for-your-fall"])
 faq_ld(p16, 'Questions Goose Creek Residents Ask About Falls on Federal Property')
+
+# ----------------------------------------------------------------------------- 17. North Charleston borrowed-car crashes
+# December 7, 2026 draft from Legal Leads Group. Same conversion as the earlier posts: the office number in the site's
+# tel format replaced the draft's two phone links, its full URLs became internal links, and its metadata block stays out
+# of the page copy. The title and description are the draft's own. The draft's Google Doc carried its own photos, the
+# cover and one each above H2s 2, 4 and 5, with alt text set in each Canva design. The cover's alt text is hero_caption,
+# and the three in-article photos are listed in images.json under this post's slug.
+# Title 38 Chapter 77 (38-77-30, 140, 142, 150, 160 and 340), 56-5-1230, 56-5-1260, 56-9-350, 15-7-30, 15-38-15,
+# 15-3-530, 49 U.S.C. 30106, the eleven opinions, the Census geocoder, the airport's ground transportation page, SCDMV's
+# collision report page and the Charleston and Dorchester courthouse listings were checked against the sources below on
+# December 7. No date, court, dollar figure, quote or outcome was wrong. Twelve passages were tightened to match their
+# sources. 38-77-160 bars a consent-to-settle clause and says "at-fault party". The insured definition in 38-77-30(7)
+# has a fifth entry, the personal representative, and covers relatives of the spouse. The $50,000 minimum is for two or
+# more people hurt in one crash. The named insured makes the 38-77-340 declaration. The crash county is one proper
+# venue under 15-7-30, not the only one. Passmore stated the negligent entrustment theory and found it did not apply.
+# Jackson v. Price lists a habit of drinking and a likelihood of driving while intoxicated. The Evans son had moved out
+# and shared a house. Gause found enough evidence to send the family purpose question to the jury, and it barred
+# punitive damages against the parent only, since the son had been dismissed, so the H4 no longer says they stay with
+# the driver. Knight's facts differ from the post's example (the named insured sought UIM after her excluded husband
+# died on his own motorcycle), and the post cites it only for enforcing the exclusion. Passmore, Jackson and Nelson
+# predate the sccourts.org archive, so their links go to Harvard's Caselaw Access Project copy of the official reports.
+# Kittredge, Gause, Smithers, Firebird and Passmore join the grammar dictionary.
+WALLS = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/28012.pdf"
+WILLIAMS_GEICO = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27435.pdf"
+KNIGHT = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/28028.pdf"
+EVANS = "https://www.sccourts.org/media/opinions/HTMLFiles/COA/4161.htm"
+GAUSE = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27261.pdf"
+PASSMORE = "https://static.case.law/sc/275/html/0618-01.html"
+LYDIA_COA = "https://www.sccourts.org/media/opinions/HTMLFiles/COA/3256.htm"
+LYDIA_SC = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/25675.htm"
+JACKSON_PRICE = "https://static.case.law/sc/288/html/0377-01.html"
+NELSON = "https://static.case.law/sc/303/html/0243-01.html"
+JAMES_KELLY = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/26447.htm"
+CHS_GROUND = "https://iflychs.com/passengers/ground-transportation/"
+USC_30106 = "https://www.law.cornell.edu/uscode/text/49/30106"
+p17 = post(hero_image='talk-to-a-north-charleston-car-accident-lawyer-about-the-owners-policy.jpg',
+     hero_caption="One person handing a set of car keys to another person in a parking lot",
+     category='Car accidents', date='2026-12-07', modified='2026-12-07',
+     title='North Charleston Car Accident Lawyer | Ask Who Pays',
+     description="Hit by someone driving another person's car? A North Charleston car accident lawyer explains the owner's policy, excluded drivers and rentals. Call today.",
+     h1="Can a North Charleston Car Accident Lawyer Go After the Owner When the Driver Who Hit You Borrowed the Car?",
+     summary="A borrowed car, a parent's car or a rental changes who pays after a North Charleston crash. How the owner's policy follows the car, what a named-driver exclusion does to the claim, and when the owner answers personally.",
+     body=(
+         "<p>Yes. South Carolina insurance follows the car, so the owner's policy must cover a driver using it with the owner's permission. A North Charleston car accident lawyer can also pursue the owner personally under the family purpose doctrine or for negligent entrustment. When the owner's insurer successfully denies coverage, your uninsured motorist coverage may step in.</p>"
+         "<p>Frost Law Group is a husband-and-wife injury firm at 128 Linwood Lane, Summerville, SC 29483, and it takes car crash cases from North Charleston. Attorneys Tara L. Frost and Jack C. Frost handle each case themselves, so you work directly with an attorney. Tara is a former Dorchester County Magistrate Judge. Jack spent 14 years in law enforcement with the Summerville Police Department and the Charleston County Sheriff's Office.</p>"
+         "<p>Did a borrowed car, a rental or a parent's car hit you in North Charleston? Call Frost Law Group at " + TEL + " for a free consultation, any hour of the day.</p>"
+         "<h2>Does Car Insurance in South Carolina Follow the Car or the Driver?</h2>"
+         f"<p>It follows the car first. The policy on the car that hit you is the first thing <a href=\"[[{CARP}]]\">Frost Law Group's car accident attorneys</a> pull after a borrowed-car wreck. The driver's own insurance, if any, comes later.</p>"
+         f"<p>The rule sits in <a href=\"{CODE_38_77}\" rel=\"noopener\" target=\"_blank\">Section 38-77-142 of the South Carolina Code</a>. An auto liability policy issued to an owner must cover the named insured. It must also cover anyone using the car with the named insured's express or implied consent. So the person who hit you may own nothing and carry nothing, and the owner's carrier can still owe for that driver's negligence.</p>"
+         "<p>Section 38-77-30(7) spells out who counts as an insured under a South Carolina auto policy. Four groups matter most here.</p>"
+         "<ul><li>The named insured, meaning the person listed on the policy, is covered.</li><li>The named insured's spouse and relatives of either one are covered while they live in the same household.</li><li>Anyone who uses the insured car with the named insured's express or implied consent is covered.</li><li>A guest riding in the insured car is covered.</li></ul>"
+         "<p>The third group decides most borrowed-car claims. So the real fight is often about permission.</p>"
+         "<h3>Express Permission and Implied Permission Both Count</h3>"
+         "<p>The statute covers both kinds of consent and defines neither. A neighbor who asks to borrow a pickup for a quick trip down Rivers Avenue, and hears yes, has express consent. A roommate who has driven the same sedan to work on Dorchester Road for months, with the spare key, has a strong implied consent argument. A teenager who took the keys after hearing no has a weak one.</p>"
+         "<h3>When the Borrower Lends the Car to Someone Else</h3>"
+         "<p>Here is where it gets tricky. Section 38-77-142 ties coverage to the consent of the named insured, the person on the policy, not to whoever holds the keys. So when a borrower hands the car to a third driver, the question becomes whether the owner's permission reached that person. The policy wording and the facts both matter, and insurers read that wording closely.</p>"
+         "<h2>How Much the Owner's Policy Pays When Someone Else Was Driving</h2>"
+         "<p>Start with the limits on the owner's declarations page, not the state minimum. In Williams v. GEICO in 2014, the Supreme Court of South Carolina said it is “the face amount of the coverage that is relevant” under Section 38-77-142. The lower minimums in Section 38-77-140 are $25,000 for one person's injuries, $50,000 for injuries to two or more people in one crash and $25,000 for property damage.</p>"
+         "<p>Why does that matter? Some policies carry step-down clauses, which shrink coverage to the state minimum in certain situations. Picture a $100,000 policy that tries to pay your claim at $25,000 because the owner's cousin was driving. How far the cases below reach any one clause depends on its wording, so a lawyer has to read the policy itself.</p>"
+         "<h3>Why a Clause Cutting Coverage to $25,000 May Be Void</h3>"
+         f"<p>Section 38-77-142(C) voids any endorsement or provision that seeks to limit or reduce the coverage the section requires. In <a href=\"{WALLS}\" rel=\"noopener\" target=\"_blank\">Nationwide Mutual Fire Insurance Co. v. Walls</a>, filed March 10, 2021, and re-filed June 3, 2021, the Supreme Court used it to strike felony and police-chase step-downs. The court said subsection (C) “makes no distinction between mandatory minimum limits and excess coverage.” Justice Kittredge's dissent called the ruling counter to every other jurisdiction in the country.</p>"
+         "<p>Subsection (A) puts permissive drivers inside that same required coverage. So a borrowed-car step-down runs into the same statute. Whether a given clause is void still turns on its language and the facts.</p>"
+         "<h3>Which Policy Pays First After a Borrowed-Car Crash</h3>"
+         "<p>Several policies can line up behind one crash, sometimes three or four. The owner's liability coverage usually answers first, because it follows the car. Other coverage may sit behind it, in an order each policy's language sets. Knowing that order early tells you how much money is really there. Stopping at the first policy can mean missing coverage you paid for yourself.</p>"
+         "<h4>The Owner's Liability Limits</h4>"
+         "<p>That is the policy on the car that hit you. It pays for the permitted driver's negligence up to its per-person and per-crash limits, subject to its terms. The driver's name does not have to appear on it. A lawyer works to learn those numbers early, since they shape every later step.</p>"
+         "<h4>The Borrower's Own Auto Policy</h4>"
+         "<p>Not every borrower has one. If the driver insures a car of their own, that policy may add coverage. Personal auto policies commonly treat a car the driver does not own as excess, so they pay after the owner's limits run out. The wording controls the order.</p>"
+         "<h4>Your Underinsured Motorist Coverage</h4>"
+         "<p>Your own policy can cover the gap when everyone else's limits fall short. Section 38-77-160 requires carriers to offer underinsured motorist coverage, called UIM, up to your liability limits, though buying it is optional. The same section bars any UIM clause that requires your carrier's consent before you settle with the at-fault party. How much UIM applies turns on where you were.</p>"
+         "<h5>When You Were Driving Your Own Car</h5>"
+         "<p>Section 38-77-160 limits excess UIM to the coverage on the vehicle involved in the crash. If you were driving your own SUV on I-526, the UIM on that SUV sets the ceiling. A higher limit on another car at home may not help.</p>"
+         "<h5>When You Were Walking or Riding in Someone Else's Car</h5>"
+         "<p>If none of your vehicles was involved, coverage is available only up to the coverage on any one of them. That rule reaches pedestrians, cyclists and passengers in a friend's car. Which limit applies is a policy question a lawyer works through with you.</p>"
+         "<h2>What Happens When the Borrower Was an Excluded Driver?</h2>"
+         "<p>The owner's policy may pay nothing. Section 38-77-340 lets an insurer and the named insured agree, in a signed endorsement, that coverage does not apply while a named person is driving. The Supreme Court of South Carolina enforced one of these exclusions in Nationwide Insurance Co. of America v. Knight, filed May 12, 2021. It found the exclusion clear and found that it violated no statute.</p>"
+         "<p>Owners sign these to keep a risky driver off their premium. Then that same driver borrows the car anyway and hits you. The owner's carrier points to the endorsement and denies the claim. That denial does not end your claim, though.</p>"
+         "<h3>The Two Promises Behind Every Named-Driver Exclusion</h3>"
+         "<p>Section 38-77-340 bars an exclusion unless the named insured declares one of two things in the agreement. One option is that the excluded person's driver's license was turned in to the Department of Motor Vehicles. The other is that a liability policy or other security exists in that person's name. So the signed form itself may point you to the next insurer.</p>"
+         "<h3>Turning to Your Own Uninsured Motorist Coverage</h3>"
+         "<p>South Carolina treats a successful denial like no insurance at all. Under Section 38-77-30(14)(b), a car counts as uninsured when its insurer successfully denies coverage. Every auto policy in the state must carry uninsured motorist coverage under Section 38-77-150, at no less than $25,000 for one person's injuries and $50,000 for two or more people in one crash. Look in these places next.</p>"
+         "<ul><li>The excluded driver's own liability policy may respond, if the named insured declared one existed.</li><li>Your uninsured motorist coverage may pay once the owner's insurer successfully denies coverage.</li><li>A policy held by a relative you live with may also cover you, since Section 38-77-30(7) counts resident relatives as insureds.</li><li>The driver stays personally liable, though a judgment against someone with no coverage can be hard to collect.</li></ul>"
+         "<p>One procedural point surprises people. Section 38-77-150(B) requires the lawsuit papers to be served on your uninsured motorist carrier, which then has 30 days to appear. It may defend in the uninsured driver's name, so your own insurer can end up across the courtroom.</p>"
+         "<h2>When Can You Sue the Car Owner Personally in South Carolina?</h2>"
+         "<p>When the owner did more than hold the title. In Evans v. Stewart in 2006, the Court of Appeals said a parent's ownership alone is not enough under the family purpose doctrine. Two South Carolina doctrines can reach past the policy to the owner. One is the family purpose doctrine, and the other is negligent entrustment.</p>"
+         "<p>Why chase the owner at all? A minimum policy can run out fast after a serious injury, and a personal claim opens the owner's own assets. Whether either doctrine fits depends on the household and on what the owner knew.</p>"
+         "<h3>The Family Purpose Doctrine for a Parent's Car</h3>"
+         "<p>South Carolina is one of a limited number of states that applies this doctrine. Under Gause v. Smithers, decided June 5, 2013, the injured person must prove the defendant is the head of the family. The defendant must also own, maintain or furnish the car. The Supreme Court said the doctrine grows out of agency law, and whether it applies is usually a jury question.</p>"
+         "<h4>Adult Children Living at Home Can Count</h4>"
+         "<p>The driver in Gause was a 25-year-old son living in a broken-down motor home beside his father's house. The Firebird was titled in the father's name, and the father paid its taxes and kept a set of keys. He let his son use it because he and his wife were tired of driving him around. That was enough to send the question to a jury.</p>"
+         "<h4>A Title in a Parent's Name Is Not Enough</h4>"
+         "<p>In Evans, a truck was titled in a mother's name because her son was 17 when he bought it. The son paid most of the price, covered gas and upkeep, and had moved out of his mother's home. The Court of Appeals affirmed summary judgment for the mother. A Charleston Southern University student driving a car a parent bought for family use presents a different set of facts.</p>"
+         "<h4>No Punitive Damages Against the Parent</h4>"
+         "<p>Gause drew one more line. The jury awarded $40,000 in punitive damages against the father, and the Supreme Court reversed that award. It declined to be the first state to allow punitive damages against a parent under this doctrine. The actual damages against the father stood.</p>"
+         "<h3>Negligent Entrustment When the Owner Knew Better</h3>"
+         "<p>This claim targets the owner's own carelessness in handing over the keys. In American Mutual Fire Insurance Co. v. Passmore in 1981, the Supreme Court said an owner who negligently entrusts a vehicle to another can be held liable. The Court of Appeals adopted a Restatement rule in Lydia v. Horton in 2000, but the Supreme Court reversed in 2003 without adopting it. These facts tend to drive an entrustment claim.</p>"
+         "<ul><li>The owner knew the borrower had a habit of drinking and was likely to drive while intoxicated, the elements listed in Jackson v. Price in 1986.</li><li>The owner knew the borrower had no valid license.</li><li>The borrower was young or new behind the wheel, and the owner knew it.</li><li>The owner knew about earlier wrecks or a habit of reckless driving.</li></ul>"
+         "<p>Each one turns on what the owner actually knew, and owners rarely volunteer it. Texts, old tickets and witness accounts are how that knowledge gets proven. How strong the claim is depends on proof a lawyer has to gather and test.</p>"
+         "<h2>Rental Cars From Charleston International Airport and the Graves Amendment</h2>"
+         "<p>Hit by a rental car? The rental company is usually not liable just because it owns the car. A federal law, 49 U.S.C. 30106, bars state-law claims against a rental or leasing business merely for being the owner. That protection holds only when the company itself committed no negligence or criminal wrongdoing. So a company that rented out a car with a known brake problem can still face a claim.</p>"
+         "<p>That rule gets plenty of use here. Charleston International Airport sits at 5500 International Boulevard, inside North Charleston in Charleston County, according to a Census Bureau address lookup. The airport says its rental desks sit past baggage claim, with returns on Level 1 of its parking deck. Start with the rental agreement, which shows who rented the car and whether the renter bought liability protection at the counter. The renter's own auto policy may also extend to a rental, depending on its terms.</p>"
+         "<h2>How a North Charleston Car Accident Lawyer Traces the Owner After a Crash</h2>"
+         f"<p>It starts with the plate. Under Section 56-5-1230, a driver in an injury crash must give their name, address and the registration number of the vehicle. That registration leads to the owner, even when the driver's name is different. From there, <a href=\"[[{CHS}/north-charleston-personal-injury-lawyers]]\">Frost Law Group's North Charleston personal injury lawyers</a> match the owner to the insurer on that car.</p>"
+         "<p>Inside city limits, Section 56-5-1260 makes the North Charleston Police Department the agency to notify after an injury crash. Gather these details while they are fresh.</p>"
+         "<ul><li>Photograph the license plate and the registration card.</li><li>Write down the officer's name and the case number.</li><li>Ask the driver who owns the car and how they got the keys, then write the answer down.</li><li>Photograph any rental barcode, fleet number or company decal on the car.</li></ul>"
+         "<h3>The 15-Day Insurance Verification Form</h3>"
+         "<p>Section 56-9-350 has the investigating officer give the operator or owner a form to verify liability insurance. It must go back to the Department of Motor Vehicles within 15 days. Failure to return it is prima facie evidence the car was uninsured, meaning early proof the other side can rebut. You can order the full collision report from SCDMV on Form FR-50 for $10.</p>"
+         "<h3>Which Courthouse Hears a Claim Against the Owner</h3>"
+         "<p>North Charleston crosses county lines. A crash on Rivers Avenue falls in Charleston County, so a civil case can be filed at 100 Broad Street in the Ninth Judicial Circuit. Dorchester Road runs into the city's Dorchester County side, which points to the courthouse in St. George and the First Circuit. Section 15-7-30 lets a case with several defendants go to any county proper for one of them. So naming the owner can add an option.</p>"
+         "<h2>How Fault Gets Split Between the Driver and the Owner</h2>"
+         "<p>South Carolina compares fault before anyone pays. Under Nelson v. Concrete Supply Co. in 1991, you recover if your negligence is not greater than the defendants' combined fault. Your share then reduces the award. Section 15-38-15 decides how the defendants split the rest, and where a jury lands on percentages is hard to predict.</p>"
+         "<p>Under Section 15-38-15(C)(3)(a), a defendant vicariously responsible for another through agency counts as one party with that defendant. So a parent liable under the family purpose doctrine shares one percentage with the driver. Negligent entrustment rests on the owner's own conduct, so the owner can get a separate share. A defendant under 50% at fault generally pays only that percentage, unless its conduct was willful, wanton, reckless or intentional.</p>"
+         "<h2>Questions North Charleston Drivers Ask About Borrowed-Car Crashes</h2>"
+         "<p>These questions come up after wrecks on Rivers Avenue, Dorchester Road and I-526 when the person behind the wheel did not own the car. Each short answer below names its source. Your own claim still turns on the policies involved and the facts of your crash.</p>"
+         "<h3>Does the Owner's Insurance Pay if the Car Was Stolen?</h3>"
+         "<p>Usually not. Section 38-77-142 covers drivers using the car with the named insured's express or implied consent, and a thief has neither. If the insurer successfully denies coverage, Section 38-77-30(14)(b) treats the car as uninsured, so your uninsured motorist coverage may pay.</p>"
+         "<h3>What if the Driver Was in a Company Car on the Clock?</h3>"
+         "<p>The employer may answer for the crash. In James v. Kelly Trucking Co. in 2008, the Supreme Court restated that an employer is liable for an employee's wrongful acts within the scope of employment. The employer's commercial auto policy then comes into play.</p>"
+         "<h3>How Long Do You Have to Sue the Driver and the Owner?</h3>"
+         "<p>Generally three years from the crash, under Section 15-3-530(5) of the South Carolina Code. The same clock usually runs against both. Different deadlines apply when a government vehicle is involved.</p>"
+         "<h3>Does the Owner's Policy Cover Damage to My Car Too?</h3>"
+         "<p>Yes, within its limits. Section 38-77-142 covers loss or damage caused by a permitted driver's negligence. Section 38-77-140 sets a $25,000 minimum for property damage in one crash.</p>"
+         "<h2>Talk to a North Charleston Car Accident Lawyer About the Owner's Policy</h2>"
+         "<p>A borrowed car can bring the owner's policy, the driver's policy, your own UM and UIM, and sometimes the owner personally into one claim. A North Charleston car accident lawyer at Frost Law Group can sort out which of them apply to your crash, and in what order.</p>"
+         "<p>Tara L. Frost and Jack C. Frost meet clients at 128 Linwood Lane, Summerville, SC 29483. Call Frost First at " + TEL + ", day or night, for a free consultation.</p>"
+         f"<p>Would you rather write first? Send the crash date, the plate number and the owner's name through the <a href=\"[[contact]]\">contact page</a>. No lawyer can promise how an insurer or a jury will respond, but the policies get read before anyone guesses.</p>"
+     ),
+     sources=[("S.C. Code §§ 38-77-30, 38-77-140, 38-77-142, 38-77-150, 38-77-160 and 38-77-340 (insureds, minimum limits, permissive users, UM and UIM coverage, named-driver exclusions)", CODE_38_77, False),
+              ("S.C. Code §§ 56-5-1230 and 56-5-1260 (duties after a crash)", CODE_56_5, False),
+              ("S.C. Code § 56-9-350 (insurance verification form)", CODE_56_9, False),
+              ("S.C. Code § 15-7-30 (venue)", CODE_15_7, False),
+              ("S.C. Code § 15-38-15 (fault shared among several parties)", CODE_15_38, False),
+              ("S.C. Code § 15-3-530 (filing deadlines)", CODE_15_3, False),
+              ("49 U.S.C. § 30106 (rented or leased vehicles)", USC_30106, False),
+              ("Williams v. Government Employees Insurance Co., S.C. Sup. Ct. Op. No. 27435 (2014)", WILLIAMS_GEICO, False),
+              ("Nationwide Mutual Fire Insurance Co. v. Walls, S.C. Sup. Ct. Op. No. 28012 (2021)", WALLS, False),
+              ("Nationwide Insurance Co. of America v. Knight, S.C. Sup. Ct. Op. No. 28028 (2021)", KNIGHT, False),
+              ("Evans v. Stewart, S.C. Ct. App. Op. No. 4161 (2006)", EVANS, False),
+              ("Gause v. Smithers, S.C. Sup. Ct. Op. No. 27261 (2013)", GAUSE, False),
+              ("American Mutual Fire Insurance Co. v. Passmore, 275 S.C. 618 (1981)", PASSMORE, False),
+              ("Lydia v. Horton, S.C. Ct. App. Op. No. 3256 (2000)", LYDIA_COA, False),
+              ("Lydia v. Horton, S.C. Sup. Ct. Op. No. 25675 (2003)", LYDIA_SC, False),
+              ("Jackson v. Price, 288 S.C. 377 (Ct. App. 1986)", JACKSON_PRICE, False),
+              ("Nelson v. Concrete Supply Co., 303 S.C. 243 (1991)", NELSON, False),
+              ("James v. Kelly Trucking Co., S.C. Sup. Ct. Op. No. 26447 (2008)", JAMES_KELLY, False),
+              ("Charleston International Airport, ground transportation", CHS_GROUND, False),
+              ("Census Bureau Geocoder", CENSUS_GEOCODER, False),
+              ("SCDMV, collision reports", DMV_REPORTS, False),
+              ("S.C. Judicial Branch, Charleston County courthouse", SCCOURTS_CHARLESTON, False),
+              ("S.C. Judicial Branch, Dorchester County courthouse", SCCOURTS_DORCHESTER, False)],
+     related=[CARP, CARP + "/uninsured-motorist-coverage-in-south-carolina", CHS + "/north-charleston-personal-injury-lawyers",
+              "hit-by-an-uninsured-driver-in-goose-creek-your-own-policy-may-be-the-answer"])
+faq_ld(p17, 'Questions North Charleston Drivers Ask About Borrowed-Car Crashes')
