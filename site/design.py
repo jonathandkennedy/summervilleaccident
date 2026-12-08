@@ -248,6 +248,17 @@ FROM_BLOG = {
 }
 
 
+# {page slug: [post slugs, newest first]}, set by build_site.init_design() from each post's related list.
+POST_LINKS = {}
+
+
+def blog_for(slug, n=4):
+    """The posts to card on a page: its FROM_BLOG picks first, then the posts that name it as related, newest first."""
+    picks = list(FROM_BLOG.get(slug, []))
+    picks += [s for s in POST_LINKS.get(slug, []) if s not in picks]
+    return picks[:n]
+
+
 def explore(p):
     """Navigation cards after the page copy: a hub's children, or a child's parent and siblings."""
     kind = p["kind"]
@@ -264,8 +275,9 @@ def explore(p):
             out.append(f'<p class="ex-title">{esc(hp["section_label"] or hp["nav_label"])}</p>{photo_cards(pages)}')
         if answers:
             out.append(f'<p class="ex-title">{lab(p, "questions")}</p>{link_list(answers)}')
-        if FROM_BLOG.get(p["slug"]):
-            out.append(f'<p class="ex-title">From the blog</p>[[postcards:{",".join(FROM_BLOG[p["slug"]])}:c2]]')
+        posts = blog_for(p["slug"])
+        if posts:
+            out.append(f'<p class="ex-title">From the blog</p>[[postcards:{",".join(posts)}:c2]]')
     else:
         sib = [s for s in pages if s != p["slug"]]
         if len(sib) > 5:  # more siblings than the grid holds: take the five after this page, wrapping round, so every child shows somewhere
@@ -277,6 +289,9 @@ def explore(p):
             others = [s for s in answers if s != p["slug"]][:8]
             if others:
                 out.append(f'<p class="ex-title">{lab(p, "questions")}</p>{link_list(others)}')
+        posts = blog_for(p["slug"])
+        if posts:
+            out.append(f'<p class="ex-title">From the blog</p>[[postcards:{",".join(posts)}:c2]]')
     if not out:
         return ""
     return f'<nav class="explore" aria-label="{esc(hp["nav_label"])}">' + "".join(out) + "</nav>"

@@ -51,6 +51,9 @@ RATING = 4.8  # Google Business Profile, September 2026. The approved proof poin
 # Google Tag Manager container, on every page of the site since October 14, 2026 (Google's snippet, head and noscript, as supplied
 # by LLG). The landers fill [[GTM_ID]] from it. Inside the container: the Google tag G-CP4MHK61GB on all pages, the Google Ads
 # conversion on the landers' lead_form_submit event, and GA4 events for phone clicks and the thank-you page.
+# IndexNow (Bing, Yandex, Seznam, Naver and others share submissions). The build serves the key at /<key>.txt, and
+# site/indexnow.py tells the engines which URLs changed after a merge. The key is public by design (December 2026).
+INDEXNOW_KEY = "3c05f197865b80c9ca65afc43aa13428"
 GTM_ID = "GTM-W8WTJ5RF"
 GTM_HEAD = ("<!-- Google Tag Manager -->"
             "<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});"

@@ -15,6 +15,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 
 from PIL import Image
@@ -236,6 +237,7 @@ def resp_img(name, alt, sizes="100vw", cls="", lazy=True, hidden=False):
 
 def init_design():
     design.url, design.resp_img, design.image_exists, design.warn = url, resp_img, image_exists, warn
+    design.POST_LINKS = blog_links()
 
 # ---------------------------------------------------------------- token expansion
 
@@ -260,6 +262,100 @@ def post_card(pg, hl=3):
 
 def posts_sorted():
     return sorted([p for p in PAGES if p["kind"] == "post"], key=lambda p: p["date"], reverse=True)
+
+
+# ---------------------------------------------------------------- blog links (December 2026 SEO pass)
+# Each post's `related` list names the practice, county, city and answer pages it was written to support. The reverse of
+# that list puts the post on those pages as a "From the blog" card (design.explore), so every post is linked from the pages
+# it supports instead of only from /blog/. A post's own "More from the blog" row shows the posts closest to it in topic.
+
+def post_targets(q):
+    out = []
+    for s in q["related"]:
+        r = resolve(s)
+        if r and r != q["slug"] and r not in out:
+            out.append(r)
+    return out
+
+
+def blog_links():
+    """{page slug: [post slugs, newest first]} for every page a post names in its related list."""
+    links = {}
+    for q in posts_sorted():
+        for r in post_targets(q):
+            links.setdefault(r, []).append(q["slug"])
+    return links
+
+
+def related_posts(p, n=3):
+    """The n posts closest to p: shared related pages, a direct link either way, then the same category. Ties go to the newest."""
+    mine = set(post_targets(p))
+
+    def score(q):
+        theirs = set(post_targets(q))
+        return 2 * len(mine & theirs) + 3 * (q["slug"] in mine or p["slug"] in theirs) + 2 * (q["category"] == p["category"])
+    return sorted([q for q in posts_sorted() if q["slug"] != p["slug"]], key=lambda q: -score(q))[:n]
+
+
+# ---------------------------------------------------------------- lastmod (December 2026 SEO pass)
+# Every page used to carry BUILD_DATE (2026-09-29) as its sitemap <lastmod> and its WebPage dateModified, whatever had
+# changed since. content/lastmod.json now keeps a fingerprint of each page's content and the date it last changed. A page
+# whose fingerprint changes takes the build date. Posts keep the editorial date in posts.py, which the page also prints.
+LASTMOD_FILE = os.path.join(SITE, "content", "lastmod.json")
+
+
+def content_fingerprint(p):
+    """The words that count as the page's content: title, description, H1, lead, body copy and FAQs. Cards, menus, photos and
+    the template do not count, so a design change moves no dates."""
+    parts = [p.get("title") or "", p.get("description") or "", p.get("h1") or "", p.get("lead") or "", p.get("body") or "",
+             json.dumps(p.get("faqs") or [], ensure_ascii=False)]
+    if p["slug"] == "blog":
+        parts.append(" ".join(q["slug"] for q in posts_sorted()))
+    if p["kind"] == "home":
+        parts.append(json.dumps(results.SETTLEMENTS))
+    text = " ".join(re.sub(r"<[^>]+>", " ", "\n".join(parts)).split())
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
+
+
+def git_date(*paths):
+    """The date of the last commit that touched any of these files, or "" without git."""
+    try:
+        return subprocess.run(["git", "log", "-1", "--format=%cs", "--", *paths], cwd=ROOT, capture_output=True, text=True, timeout=30).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
+def seed_date(p):
+    """A page's first ledger date: the last commit that changed its source."""
+    if p["slug"] == "blog":
+        return max(q["date"] for q in posts_sorted())
+    src = None
+    if p.get("_llg") and os.path.exists(os.path.join(ROOT, "llg", "pages", p["_llg"] + ".html")):
+        src = ["llg/pages/" + p["_llg"] + ".html"] + (["site/content/results.py"] if p["kind"] == "home" else [])
+    else:
+        src = [{"questions": "site/content/questions_index.py"}.get(p["slug"], "site/content/legacy.py" if p.get("_legacy") else "site/content/core.py")]
+    return max([git_date(f) for f in src] + [BUILD_DATE])
+
+
+def apply_lastmod(save):
+    ledger = json.load(open(LASTMOD_FILE, encoding="utf-8")) if os.path.exists(LASTMOD_FILE) else {}
+    today = datetime.date.today().isoformat()
+    out = {}
+    for p in PAGES:
+        if p["kind"] == "post" or p["noindex"]:
+            continue
+        fp = content_fingerprint(p)
+        rec = ledger.get(p["slug"])
+        if not rec:
+            rec = {"date": seed_date(p), "hash": fp}
+        elif rec["hash"] != fp:
+            rec = {"date": today, "hash": fp}
+        out[p["slug"]] = rec
+        p["modified"] = rec["date"]
+    if save and out != ledger:
+        with open(LASTMOD_FILE, "w", encoding="utf-8") as f:
+            json.dump(dict(sorted(out.items())), f, indent=1)
+            f.write("\n")
 
 
 def fmt_date(d):
@@ -812,7 +908,7 @@ def body_html(p):
         if p["sources"]:
             from content.base import sources as _sources
             inner += _sources(p["sources"])
-        others = [q["slug"] for q in posts_sorted() if q["slug"] != p["slug"]][:3]
+        others = [q["slug"] for q in related_posts(p, 3)]
         inner += '<nav class="explore" aria-label="More from the blog"><p class="ex-title">More from the blog</p><ul class="posts">' + "".join(post_card(BY_SLUG[s]) for s in others) + "</ul></nav>"
         return f'<main id="main"><div class="wrap layout long"><div class="main prose long">{inner}</div>{design.aside_long(p, secs)}</div></main>'
     inner = p["body"]
@@ -1109,6 +1205,9 @@ def write_prod():
     # Google Search Console ownership files. Google re-reads each one, so deleting a file un-verifies its owner's property.
     for name in SEARCH_CONSOLE_FILES:
         open(os.path.join(OUT, name), "w", encoding="utf-8").write(f"google-site-verification: {name}")
+    # IndexNow key file: the engines fetch it to confirm that a submission came from the site's owner.
+    if firm.INDEXNOW_KEY:
+        open(os.path.join(OUT, firm.INDEXNOW_KEY + ".txt"), "w", encoding="utf-8").write(firm.INDEXNOW_KEY)
     open(os.path.join(OUT, ".htaccess"), "w", encoding="utf-8").write(htaccess())
     open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8").write(llms_txt())
     write_vercel_json()
@@ -1506,6 +1605,7 @@ def main():
     ap.add_argument("--preview", help="write a single-file preview to this path instead of website/")
     args = ap.parse_args()
     init_design()
+    apply_lastmod(save=not args.preview)
     check_global()
     if args.preview:
         MODE = "preview"
