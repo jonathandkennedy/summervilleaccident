@@ -273,6 +273,7 @@ def main():
     ban(r"\bguarante\w*", "Guarantee language (only 'no lawyer can guarantee' style disclaimers allowed, rewrite)", level="WARN")
     ban(r"no (legal |attorney'?s? )?fees?\b|unless we win|until we win|(you|clients?) (will )?(pay|owe) (us )?nothing|(pay|owe) (us )?nothing (unless|until|if)|only (get )?paid (if|when)|contingen\w*|percentage of (the|your|any) recovery|\bno win\b", "Fee language, on hold under SC Rule 7.2(f)")
     ban(r"judge frost|sitting judge|current judge|serves as a judge|is a (former )?judge who", "Judicial title misuse")
+    ban(r"call[- ]?cent(?:er|re)|answering service|intake service|switchboard|centro de llamadas", "A 24/7 intake team takes the calls (2026-12-09), so cut any line saying a call skips a call center or answering service")
     ban(r"\belli\b|\belliana\b", "Elli has died, never mention")
     ban(r"retire\w*[^.]{0,40}\b(2013|2015)\b|\b(2013|2015)\b[^.]{0,40}retire", "Retirement year for Jack Frost")
     ban(r"\bgeorgia\b|\bsavannah\b", "Georgia or Savannah reference")
