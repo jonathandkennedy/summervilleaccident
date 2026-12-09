@@ -329,6 +329,14 @@ Still open:
 
 - **Lander testimonials (for Daylin, not the client).** Before this change, the lander form and reviews band already quoted "My family settled our claim with this company following a car accident last year." A testimonial about a result falls under Rule 7.1(d)(4), and the lander footer is the only statement on those pages. That is worth raising with Daylin alongside the results decision.
 
+## SEMDash pass and RSS feed, December 9, 2026
+
+`SEO-SEMDASH-2026-12-09.md` reads the December 8 SEMDash pull. All 24 Summerville seed keywords already have a page. Neither Frost domain ranks in the top 10 or the local pack for any of them, and the site has 4 real referring domains against 431 to 1,496 for the top competitors. The work that moves rankings now is off-site, and the report lists it in order.
+
+- **RSS feed.** `rss_xml()` in `build_site.py` writes `website/feed.xml`, an RSS 2.0 feed of every post, newest first. Each item takes the post's H1, summary, date, category, author and cover photo, so the feed has no copy of its own. `head_html()` adds a `rel="alternate"` feed link to every page, and `vercel.json` serves the feed as `application/rss+xml`. Feedspot, which links all four top competitors from its South Carolina law feeds list, lists blogs by feed. Submit the feed there after the deploy.
+- **Disavow.** `disavow-2026-12-09.txt` lists the 63 link-selling domains from SEMDash report 08. It stays unused unless Search Console shows a manual action for unnatural links.
+- **Corrections.** The SEMDash summary called the site client-side rendered. It is static HTML, and a plain curl gets the full page. The bare-domain 308 to www is a single hop.
+
 ## SEO pass, December 8, 2026
 
 Daylin asked for an SEO review and for every fix to go live. Semdash was not connected to the session, so this pass used the built site, the live domain and public search checks. The keyword, ranking and backlink work waits on the Semdash exports. No page copy, title, description, heading or slug changed, and a text comparison of every page's main content outside the card sections shows no change.

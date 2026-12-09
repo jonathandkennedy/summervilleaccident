@@ -1,0 +1,72 @@
+# Disavow file for summervilleaccidentattorney.com, prepared 2026-12-09 from SEMDash report 08 (pulled 2026-12-08).
+# HOLD. Upload this only if Search Console shows a manual action for unnatural links to the site.
+# Google ignores links like these on its own, and its documentation says most sites never need the disavow tool.
+# Every domain below linked to the bare domain with an anchor that advertises PBN links, outreach links,
+# a Pinterest traffic tool, or a casino or betting site. SEMDash first saw them between November 2023 and November 2026.
+# Not included: frostlawgroupsc.com, attorneyslisted.com, juridipedia.com and injury-attorney-lawyer.com (real listings),
+# and 28 auto-generated site-info pages (website worth, URL shortener and stats pages), which Google already discounts.
+# Upload at https://search.google.com/search-console/disavow-links for the Domain property.
+
+domain:789taya.online
+domain:archive-hu.com
+domain:bestnz-poker-casinoslot.com
+domain:bestonlinecasinomexico.online
+domain:betulcrime.com
+domain:betwinnermirror.com
+domain:bomcaminho.com
+domain:bramo.shop
+domain:brinto.shop
+domain:browardmac.shop
+domain:bureatag.com
+domain:burpio.shop
+domain:cinto.shop
+domain:clifflisting.com
+domain:clinto.shop
+domain:cmocheatsheets.com
+domain:cralto.shop
+domain:cripio.shop
+domain:cvillico.com
+domain:dbike-us.com
+domain:dupurgeniefr.com
+domain:elitesmm.shop
+domain:fashionclothingnews.com
+domain:film-japan.com
+domain:florta.shop
+domain:forbesstories.com
+domain:ggmap.us.com
+domain:global-ranks.pages.dev
+domain:homesforsaleoldgreenwichct.com
+domain:juvex.shop
+domain:kernelpanicpodcast.com
+domain:lordsserial.xyz
+domain:lorentius.com
+domain:mediaboooster.com
+domain:merrigoldfinance.com
+domain:mertio.shop
+domain:minvio.shop
+domain:ninko.shop
+domain:onlinecasinouknew.online
+domain:otorented.com
+domain:poker-manila.com
+domain:prepaidgiftbalance.online
+domain:productmax.space
+domain:quotesblom.com
+domain:rank-seo-now.shop
+domain:realwinningonlinecasino.online
+domain:sahammurah.com
+domain:seocodeminty.site
+domain:seoninjalinkboost.site
+domain:seorankkeywordly.site
+domain:sisusan88ax.shop
+domain:teaserspublichouse.com
+domain:techbumppy.com
+domain:thcradar.com
+domain:thedocmag.com
+domain:theforbestimes.com
+domain:top5casino.online
+domain:topentreno.com
+domain:totoonepick.com
+domain:ufabettererm4.com
+domain:uncledspizza.com
+domain:websquemolan.com
+domain:wioutlet.com
