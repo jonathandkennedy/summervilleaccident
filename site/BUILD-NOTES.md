@@ -341,6 +341,7 @@ Daylin approved Option A for the Charleston car accident page and all four answe
 - **Fact Book address.** SCDPS moved the 2024 Fact Book. The old address under `ohsjp/fact%20book/` returns 404, so the distracted driving, motorcycle helmet and pedestrian pages and `plan.json` now use `https://scdps.sc.gov/sites/scdps/files/Documents/ohsjp/2024%20Fact%20Book.pdf`.
 - **Photos.** Ten licensed Canva stock photos, placed in design DAHdQSBlVBg (a copy of template DAHS3fxddsA) and exported at 1200x675. Canva's export carries the account and author in its XMP, so each file was saved again as a progressive JPG with no EXIF or XMP, like the other page photos, and none carries AI provenance data. Each was viewed at full size, no stock ID repeats, and the nearest existing photo sits 86 of 256 bits away on a difference hash. `site/PHOTOS.md` lists them as batch 6.
 - **Grammar allowlist.** `grammar-scan.py` accepts the slip page H1 "What Are South Carolina's Slip and Fall Laws", where "Laws" is the plural subject.
+- **Lastmod for new pages.** `seed_date()` dated a page by the last commit to its source, so a new page built before its first commit fell back to the September 29 build date. The Charleston car page went live with that date in its sitemap `lastmod` and `dateModified`. A new page whose source has no commit yet now starts on the build date, and the Charleston entry in `lastmod.json` reads December 9, 2026.
 
 ## SEMDash pass and RSS feed, December 9, 2026
 

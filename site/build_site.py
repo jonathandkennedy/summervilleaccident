@@ -334,7 +334,10 @@ def seed_date(p):
         src = ["llg/pages/" + p["_llg"] + ".html"] + (["site/content/results.py"] if p["kind"] == "home" else [])
     else:
         src = [{"questions": "site/content/questions_index.py"}.get(p["slug"], "site/content/legacy.py" if p.get("_legacy") else "site/content/core.py")]
-    return max([git_date(f) for f in src] + [BUILD_DATE])
+    dates = [git_date(f) for f in src]
+    if not dates[0] and src[0].startswith("llg/pages/") and shutil.which("git"):
+        return datetime.date.today().isoformat()  # a new page whose source is not committed yet starts today
+    return max(dates + [BUILD_DATE])
 
 
 def apply_lastmod(save):
