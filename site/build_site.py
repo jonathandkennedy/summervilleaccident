@@ -1080,6 +1080,7 @@ def head_html(p):
         f'{firm.GTM_HEAD}'
         f'<title>{esc(p["title"])}</title><meta name="description" content="{esc(p["description"])}">{robots}'
         f'<link rel="canonical" href="{abs_url(p["slug"])}">{alt}'
+        f'<link rel="alternate" type="application/rss+xml" title="{esc(FEED_TITLE)}" href="{ORIGIN}/feed.xml">'
         f'<meta property="og:type" content="{og_type}"><meta property="og:site_name" content="{esc(firm.SITE_NAME)} · {esc(firm.NAME)}"><meta property="og:title" content="{esc(p["title"])}">'
         f'<meta property="og:description" content="{esc(p["description"])}"><meta property="og:url" content="{abs_url(p["slug"])}"><meta property="og:image" content="{share_image(p)}">'
         f'<meta property="og:image:width" content="{share_size(p)[0]}"><meta property="og:image:height" content="{share_size(p)[1]}">'
@@ -1210,6 +1211,7 @@ def write_prod():
         open(os.path.join(OUT, firm.INDEXNOW_KEY + ".txt"), "w", encoding="utf-8").write(firm.INDEXNOW_KEY)
     open(os.path.join(OUT, ".htaccess"), "w", encoding="utf-8").write(htaccess())
     open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8").write(llms_txt())
+    open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8").write(rss_xml())
     write_vercel_json()
     write_middleware()
     p404 = dict(BY_SLUG["home"], slug="404", nav_label="Page not found", title="Page not found | Summerville Accident Attorney", description="That page has moved.", h1="We couldn't find that page", kind="page", layout="one", noindex=True,
@@ -1426,11 +1428,50 @@ def write_vercel_json():
         "headers": [
             {"source": "/assets/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]},
             {"source": "/lp/(.*)", "headers": [{"key": "X-Robots-Tag", "value": "noindex, follow"}]},
+            {"source": "/feed.xml", "headers": [{"key": "Content-Type", "value": "application/rss+xml; charset=utf-8"}]},
             {"source": "/(.*)", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}, {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
                                              {"key": "X-Frame-Options", "value": "SAMEORIGIN"}, {"key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()"}]},
         ],
     }
     open(os.path.join(ROOT, "vercel.json"), "w", encoding="utf-8").write(json.dumps(cfg, indent=2) + "\n")
+
+
+FEED_TITLE = "Frost Law Group Injury Law Blog"
+
+
+def rss_date(d):
+    """RFC 822 date for a post's YYYY-MM-DD date, at noon Eastern so readers show the same calendar day."""
+    y, m, dd = (int(x) for x in d.split("-"))
+    t = datetime.datetime(y, m, dd, 12, 0)
+    off = "-0400" if 3 < m < 11 or (m == 3 and dd > 13) or (m == 11 and dd < 7) else "-0500"  # close enough to the DST switch for a date-only feed
+    return t.strftime("%a, %d %b %Y %H:%M:%S ") + off
+
+
+def rss_xml():
+    """RSS 2.0 feed of the blog posts (December 2026). Feed directories such as Feedspot list law blogs by their feed,
+    and feed readers and aggregators find new posts through it. Each item carries the post's own title, summary,
+    date, category and byline, so the feed adds no copy of its own."""
+    blog = BY_SLUG["blog"]
+    posts = posts_sorted()
+    items = []
+    for p in posts:
+        a = firm.ATTORNEYS[p["author"]]
+        img = p.get("hero_image")
+        enc = ""
+        if img and os.path.exists(os.path.join(OUT, "assets", "img", img)):
+            size = os.path.getsize(os.path.join(OUT, "assets", "img", img))
+            enc = f'<enclosure url="{ORIGIN}/assets/img/{esc(img)}" length="{size}" type="image/jpeg"/>'
+        items.append(
+            f"<item><title>{esc(p['h1'])}</title><link>{abs_url(p['slug'])}</link>"
+            f'<guid isPermaLink="true">{abs_url(p["slug"])}</guid><pubDate>{rss_date(p["date"])}</pubDate>'
+            f"<dc:creator>{esc(a['name'])}</dc:creator><category>{esc(p['category'])}</category>"
+            f"<description>{esc(p['summary'])}</description>{enc}</item>")
+    return ('<?xml version="1.0" encoding="UTF-8"?>'
+            '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>'
+            f"<title>{esc(FEED_TITLE)}</title><link>{abs_url('blog')}</link><description>{esc(blog['description'])}</description>"
+            f'<language>en-us</language><atom:link href="{ORIGIN}/feed.xml" rel="self" type="application/rss+xml"/>'
+            f"<lastBuildDate>{rss_date(posts[0]['date'])}</lastBuildDate>"
+            + "".join(items) + "</channel></rss>")
 
 
 def llms_txt():
