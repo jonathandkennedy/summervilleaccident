@@ -14,6 +14,7 @@ Every photo is a licensed Canva stock photo. Each was placed in a copy of Canva 
 | 3 | DAHXWp2WVmE | 65 |
 | 4 | DAHXWpGanY0 | 65 |
 | 5, three replacements | DAHXWnL8JS4 | 3 |
+| 6, December 9, 2026 pages | DAHdQSBlVBg | 10 |
 
 ## Photos by Page
 
@@ -241,6 +242,8 @@ Every photo is a licensed Canva stock photo. Each was placed in a copy of Canva 
 | Mount Pleasant Car Accident Lawyers | Under H2 6 | `mount-pleasant-car-accident-lawyers-woman-phone-call-kitchen.jpg` | MAEfmVqRsKk |
 | West Ashley Car Accident Lawyers | Featured | `west-ashley-car-accident-lawyers-ashley-river-bridge-aerial.jpg` | MAC8IIzr4Co |
 | West Ashley Car Accident Lawyers | Under H2 6 | `west-ashley-car-accident-lawyers-man-phone-call-sofa.jpg` | MAHTkDy_GaU |
+| Charleston Car Accident Lawyers | Featured | `charleston-car-accident-lawyers-silver-and-blue-cars-crumpled-on-city-street.jpg` | MAHFIqOgsnk |
+| Charleston Car Accident Lawyers | Under H2 6 | `charleston-car-accident-lawyers-woman-on-phone-call-on-sofa.jpg` | MAEaBtUvkVE |
 | Goose Creek Car Accident Lawyers | Featured | `goose-creek-car-accident-lawyers-rainy-traffic-signals-dusk.jpg` | MAC74pPHiao |
 | Goose Creek Car Accident Lawyers | Under H2 6 | `goose-creek-car-accident-lawyers-woman-phone-breakfast.jpg` | MAHQL7BBOmM |
 | Moncks Corner Car Accident Lawyers | Featured | `moncks-corner-car-accident-lawyers-lake-moultrie-shore.jpg` | MAE2aCn7fUw |
@@ -287,6 +290,14 @@ Every photo is a licensed Canva stock photo. Each was placed in a copy of Canva 
 | How Long Does a Car Accident Case Take | Under H2 5 | `how-long-does-a-car-accident-case-take-white-rocking-chairs-on-porch.jpg` | MAEE97A0jKk |
 | Who Is Liable in a Truck Accident | Featured | `who-is-liable-in-a-truck-accident-semi-truck-on-divided-highway.jpg` | MADPsDpJ2uQ |
 | Who Is Liable in a Truck Accident | Under H2 6 | `who-is-liable-in-a-truck-accident-planner-pen-and-phone-on-table.jpg` | MAG-lEznybg |
+| Who Goes First at a Four-Way Stop in South Carolina | Featured | `who-goes-first-at-a-four-way-stop-in-south-carolina-two-stop-signs-with-4-way-plates.jpg` | MAEECfx6TwE |
+| Who Goes First at a Four-Way Stop in South Carolina | Under H2 4 | `who-goes-first-at-a-four-way-stop-in-south-carolina-older-man-on-phone-on-sofa.jpg` | MAGctY8lbik |
+| Do You Have to Report a Dog Bite in South Carolina | Featured | `do-you-have-to-report-a-dog-bite-in-south-carolina-blue-tag-on-dog-collar.jpg` | MAFT8Nswm6A |
+| Do You Have to Report a Dog Bite in South Carolina | Under H2 5 | `do-you-have-to-report-a-dog-bite-in-south-carolina-woman-in-plaid-shirt-on-phone.jpg` | MAElQIRKl6U |
+| What Is the Statute of Limitations for Wrongful Death in South Carolina | Featured | `what-is-the-statute-of-limitations-for-wrongful-death-in-south-carolina-hourglass-beside-desk-calendar.jpg` | MAEVB00kwDE |
+| What Is the Statute of Limitations for Wrongful Death in South Carolina | Under H2 4 | `what-is-the-statute-of-limitations-for-wrongful-death-in-south-carolina-young-man-on-phone-on-sofa.jpg` | MAEEfg_h5VU |
+| What Are South Carolina's Slip and Fall Laws | Featured | `what-are-south-carolinas-slip-and-fall-laws-bilingual-wet-floor-sign-in-restaurant.jpg` | MAGK_uTd-vw |
+| What Are South Carolina's Slip and Fall Laws | Under H2 5 | `what-are-south-carolinas-slip-and-fall-laws-older-woman-on-phone-in-kitchen.jpg` | MADFkByLQRA |
 | Abogado de Accidentes de Carro en Summerville | Featured | `abogado-de-accidentes-de-carro-en-summerville-choque-lateral-carro-blanco-y-azul.jpg` | MAC9YWtp-II |
 | Abogado de Accidentes de Carro en Summerville | Under H2 7 | `abogado-de-accidentes-de-carro-en-summerville-mujer-hablando-por-telefono-en-sofa.jpg` | MADQy-DgdyE |
 

@@ -329,6 +329,19 @@ Still open:
 
 - **Lander testimonials (for Daylin, not the client).** Before this change, the lander form and reviews band already quoted "My family settled our claim with this company following a car accident last year." A testimonial about a result falls under Rule 7.1(d)(4), and the lander footer is the only statement on those pages. That is worth raising with Daylin alongside the results decision.
 
+## Five new pages from the SEMDash pass, December 9, 2026
+
+Daylin approved Option A for the Charleston car accident page and all four answer page outlines in `SEO-SEMDASH-2026-12-09.md`. Manifest v7 now lists 99 pages.
+
+- **Pages.** `/personal-injury-attorneys-in-charleston-county/charleston-car-accident-lawyers/` (city page under the Charleston County parent), `/car-accident-attorneys-in-summerville/who-goes-first-at-a-four-way-stop-in-south-carolina/`, `/dog-bite-attorneys-in-summerville/do-you-have-to-report-a-dog-bite-in-south-carolina/`, `/wrongful-death-attorneys-in-summerville/what-is-the-statute-of-limitations-for-wrongful-death-in-south-carolina/` and `/slip-and-fall-attorneys-in-summerville/what-are-south-carolinas-slip-and-fall-laws/`. Each is in `plan.json`, the manifest and the Locations or Questions menu, and the build's cannibalization check passes.
+- **Without the kit zip.** The five page files and their sidecars were written in the session, and `frost_check.py` cleared all five with the sidecars in place. The sidecars are gitignored, so add them to the kit zip before it is next rebuilt.
+- **Four-way H1.** The outline's "right of way at a four-way stop" became "Who Goes First at a Four-Way Stop in South Carolina", because the first version repeated a word in the SEO title.
+- **FAQ schema.** `_faqs()` in `site/content/llg.py` builds FAQPage schema only from headings that end in a question mark, so several H2s and H3s on the four answer pages are written as questions.
+- **Inbound links.** One existing phrase on each of four related pages now links a new answer page, with no word changed: "four-way stop" on what to do after a car accident, "report a bite to the county health department" on the dog bite strict liability page, "three-year period" on the fatal car accident page, and "adult trespassers, invitees and licensees" on the premises liability page.
+- **Fact Book address.** SCDPS moved the 2024 Fact Book. The old address under `ohsjp/fact%20book/` returns 404, so the distracted driving, motorcycle helmet and pedestrian pages and `plan.json` now use `https://scdps.sc.gov/sites/scdps/files/Documents/ohsjp/2024%20Fact%20Book.pdf`.
+- **Photos.** Ten licensed Canva stock photos, placed in design DAHdQSBlVBg (a copy of template DAHS3fxddsA) and exported at 1200x675. Canva's export carries the account and author in its XMP, so each file was saved again as a progressive JPG with no EXIF or XMP, like the other page photos, and none carries AI provenance data. Each was viewed at full size, no stock ID repeats, and the nearest existing photo sits 86 of 256 bits away on a difference hash. `site/PHOTOS.md` lists them as batch 6.
+- **Grammar allowlist.** `grammar-scan.py` accepts the slip page H1 "What Are South Carolina's Slip and Fall Laws", where "Laws" is the plural subject.
+
 ## SEMDash pass and RSS feed, December 9, 2026
 
 `SEO-SEMDASH-2026-12-09.md` reads the December 8 SEMDash pull. All 24 Summerville seed keywords already have a page. Neither Frost domain ranks in the top 10 or the local pack for any of them, and the site has 4 real referring domains against 431 to 1,496 for the top competitors. The work that moves rankings now is off-site, and the report lists it in order.
