@@ -45,6 +45,11 @@ def check(p, html, pages):
         out.append("!retirement year for Jack Frost")
     if re.search(r"judge frost", text, re.I):
         out.append('!"Judge Frost"')
+    # 2026-12-09: every CallRail number forwards to an outsourced 24/7 intake team, so no page may say a call skips a call
+    # center, an answering service or an intake service (SC Rule 7.1). Saying an attorney answers is allowed off the landers.
+    m = re.search(r"call[- ]?cent(er|re)|answering service|intake service|switchboard|centro de llamadas", text, re.I)
+    if m:
+        out.append(f"!says a call skips a call center or answering service ({m.group(0)!r}), cut the contrast")
     # SC Rule 7.1(b) and (d)(4), with Comment [3]: the results bands carry no disclaimer of their own (2026-10-29), so the
     # site footer's must stay. The footer is the page's last <footer>; review quotes use <footer> too, and come before it.
     if re.search(r"\bdata-results\b", html):

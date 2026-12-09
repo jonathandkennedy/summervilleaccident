@@ -39,13 +39,13 @@ def practice_cards():
 # ----------------------------------------------------------------------------- ABOUT / TEAM
 about_body = (
     '<h2>A husband-and-wife law firm in Summerville</h2>'
-    '<p>Frost Law Group is built on a simple idea: people in a crisis should be able to talk to the lawyer, not a call center. Jack and Tara Frost are married, were Summerville High School sweethearts, and share an office on Linwood Lane with their paralegal, Cassie, and two Golden Retrievers who greet clients at the door.</p>'
+    '<p>Frost Law Group is built on a simple idea: people in a crisis should be able to talk to the lawyer. Jack and Tara Frost are married, were Summerville High School sweethearts, and share an office on Linwood Lane with their paralegal, Cassie, and two Golden Retrievers who greet clients at the door.</p>'
     '<p>Tara L. Frost focuses on personal injury, car accident and truck accident claims, and she is a former Dorchester County Magistrate Judge and Associate Probate Judge. Jack C. Frost spent fourteen years with the Summerville Police Department and the Charleston County Sheriff\'s Office before he practiced law, so he knows how a collision report is put together.</p>'
     '[[team]]'
     '<h2>How we work</h2>'
     + checks([
         "Your consultation is free and confidential.",
-        "You meet with an attorney, not an intake service.",
+        "You meet with an attorney.",
                 "We say when you do not need a lawyer. A minor property-damage claim with no injury is usually something you can handle yourself, and we will tell you how.",
         "If you cannot travel after an injury, call and tell us. We will talk through how to meet.",
             ]) +
@@ -133,7 +133,7 @@ contact_body = (
         twocol(
             '<h3 style="margin-top:0">Tell us about your case</h3><p class="small" style="margin:0 0 .8rem">Free, confidential, no obligation. An attorney will get back to you.</p>[[form]]',
             '<h3 style="margin-top:0">What to expect</h3>' + checks([
-                "You talk to Tara or Jack, not an intake service.",
+                "You talk to Tara or Jack.",
                 "We tell you honestly whether you have a claim, what it may be worth, and what to do next, whether or not you hire us.",
                 "Bring or send what you have: the collision report or FR-10, photos, the other driver's insurance card, your own policy, medical paperwork and any letters from an insurer. Photos on your phone are fine.",
                 "If you cannot travel after an injury, tell us, and we will talk through how to meet.",

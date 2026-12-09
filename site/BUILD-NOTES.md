@@ -329,6 +329,13 @@ Still open:
 
 - **Lander testimonials (for Daylin, not the client).** Before this change, the lander form and reviews band already quoted "My family settled our claim with this company following a car accident last year." A testimonial about a result falls under Rule 7.1(d)(4), and the lander footer is the only statement on those pages. That is worth raising with Daylin alongside the results decision.
 
+## Call center wording cut, December 9, 2026
+
+Daylin decided that saying a lawyer answers the phone and saying a 24/7 intake team takes the call are interchangeable, so the lines that say a call reaches an attorney stay. The contrast that came with many of them did not. Every CallRail number forwards to the outsourced 24/7 intake team (November 9), so a line saying a call skips a call center could read as misleading under SC Rule 7.1. At Daylin's direction the same day, every such clause came out and the rest of each sentence stayed.
+
+- **What changed.** 68 clauses on 61 long-form pages ("not a call center", "rather than an answering service", "no call center stands in between", "not a switchboard", "rather than an operator", the Spanish page's "no un centro de llamadas" and the home page's "not a call center or an intake service"), 9 lines in blog posts, and 3 lines in `core.py` (About's opening line, About's "not an intake service" and Contact's "not an intake service"). Each edit only removed words, so it went through without the kit zip.
+- **Guard.** `site/checks.py` fails any page that says call center, answering service, intake service, switchboard or centro de llamadas, and `frost_check.py` fails the same words in long-form copy. `LANDER_FORBIDDEN` is unchanged.
+
 ## Five new pages from the SEMDash pass, December 9, 2026
 
 Daylin approved Option A for the Charleston car accident page and all four answer page outlines in `SEO-SEMDASH-2026-12-09.md`. Manifest v7 now lists 99 pages.
