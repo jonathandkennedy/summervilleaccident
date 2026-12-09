@@ -4,6 +4,8 @@ Version 7, September 28, 2026, for summervilleaccidentattorney.com. It replaces 
 
 **Updated October 8, 2026.** Blog posts moved out of /blog/ to root URLs, and each slug is now the post's full title. The four October posts were added, and the redirect map gained the eight earlier /blog/ post addresses. Every old address now reaches its new page in one hop. Sections 2, 3, 7 and 8 show the changes.
 
+**Updated December 9, 2026.** The SEMDash pass added one city page, Charleston Car Accident Lawyers, and four answer pages. Daylin approved them from `SEO-SEMDASH-2026-12-09.md`, Decisions 1 and 2. Sections 3, 5 and 6 show them. The four-way stop page targets "who goes first at a four-way stop" instead of the outline's "right of way" wording, because the SEO title check refuses a repeated word and "right of way at a four-way stop" repeats "way". The question form is also the larger search.
+
 ## Status, September 29, 2026
 
 All 74 long-form pages in this manifest are written, reviewed and fixed. Each English page has cleared the page gate with grammar checks. They are in the GitHub repository on the branch llg/manifest-v7, and Vercel built a preview of that branch successfully. Production on summervilleaccident-pi.vercel.app serves main. The branch still needs to be merged into main, and that merge is Daylin's to approve.
@@ -56,14 +58,14 @@ Three page types are new, and each follows the H1 equals slug rule.
 | Practice child | 20 | 64,000 |
 | County parent | 8 | 41,600 |
 | County child | 6 | 19,200 |
-| City page (county child) | 8 | 25,600 |
-| Answer page | 19 | 34,200 |
+| City page (county child) | 9 | 28,600 |
+| Answer page | 23 | 41,400 |
 | Spanish page | 1 | 2,500 |
 | Question index | 1 | 800 |
 | Legacy page | 1 | 0 |
 | Site page (repo, compliance fixes) | 10 | 0 |
 | Blog post | 8 | 0 |
-| **Total** | **94** | **246,100** |
+| **Total** | **99** | **256,300** |
 
 Word targets: homepage 4,000 to 5,000 (cut from 8,000 to 10,000 on October 11, 2026, so the home page routes to the parents instead of repeating them), parents 5,000, children and city pages 3,000, answer pages 1,500 to 2,000, Spanish page about 2,500. Answer pages are a new page type, and their target is a judgment call against the audit's 800 to 1,500.
 
@@ -115,6 +117,7 @@ Word targets: homepage 4,000 to 5,000 (cut from 8,000 to 10,000 on October 11, 2
 | Who Is at Fault in a Rear End Collision | Answer page | /car-accident-attorneys-in-summerville/who-is-at-fault-in-a-rear-end-collision/ | NEW, rewritten from the repo page with its errors fixed |
 | How Much Is My Car Accident Case Worth | Answer page | /car-accident-attorneys-in-summerville/how-much-is-my-car-accident-case-worth/ | NEW, rewritten from the repo page with its errors fixed |
 | How Long Does a Car Accident Case Take | Answer page | /car-accident-attorneys-in-summerville/how-long-does-a-car-accident-case-take/ | NEW, rewritten from the repo page with its errors fixed |
+| Who Goes First at a Four-Way Stop in South Carolina | Answer page | /car-accident-attorneys-in-summerville/who-goes-first-at-a-four-way-stop-in-south-carolina/ | NEW December 9, 2026, SEMDash pass |
 
 ### Under Truck Accident Attorneys in Summerville
 
@@ -147,6 +150,7 @@ Word targets: homepage 4,000 to 5,000 (cut from 8,000 to 10,000 on October 11, 2
 | Retail Slip and Fall Lawyers in Summerville | Practice child | /slip-and-fall-attorneys-in-summerville/retail-slip-and-fall-lawyers-in-summerville/ | Written, fix pass |
 | Apartment Injury Lawyers in Summerville | Practice child | /slip-and-fall-attorneys-in-summerville/apartment-injury-lawyers-in-summerville/ | Written, fix pass |
 | Premises Liability Lawyers in Summerville | Practice child | /slip-and-fall-attorneys-in-summerville/premises-liability-lawyers-in-summerville/ | Written, fix pass |
+| What Are South Carolina's Slip and Fall Laws | Answer page | /slip-and-fall-attorneys-in-summerville/what-are-south-carolinas-slip-and-fall-laws/ | NEW December 9, 2026, SEMDash pass |
 
 ### Under Dog Bite Attorneys in Summerville
 
@@ -155,6 +159,7 @@ Word targets: homepage 4,000 to 5,000 (cut from 8,000 to 10,000 on October 11, 2
 | Dog Bite Strict Liability Lawyers in Summerville | Practice child | /dog-bite-attorneys-in-summerville/dog-bite-strict-liability-lawyers-in-summerville/ | Written, fix pass |
 | Child Dog Bite Injury Lawyers in Summerville | Practice child | /dog-bite-attorneys-in-summerville/child-dog-bite-injury-lawyers-in-summerville/ | Written, fix pass |
 | Dog Bite Insurance Claim Lawyers in Summerville | Practice child | /dog-bite-attorneys-in-summerville/dog-bite-insurance-claim-lawyers-in-summerville/ | Written, fix pass |
+| Do You Have to Report a Dog Bite in South Carolina | Answer page | /dog-bite-attorneys-in-summerville/do-you-have-to-report-a-dog-bite-in-south-carolina/ | NEW December 9, 2026, SEMDash pass |
 
 ### Under Wrongful Death Attorneys in Summerville
 
@@ -163,6 +168,7 @@ Word targets: homepage 4,000 to 5,000 (cut from 8,000 to 10,000 on October 11, 2
 | Fatal Car Accident Lawyers in Summerville | Practice child | /wrongful-death-attorneys-in-summerville/fatal-car-accident-lawyers-in-summerville/ | Written, fix pass |
 | Survival Action Lawyers in Summerville | Practice child | /wrongful-death-attorneys-in-summerville/survival-action-lawyers-in-summerville/ | Written, fix pass |
 | Fatal Truck Accident Lawyers in Summerville | Practice child | /wrongful-death-attorneys-in-summerville/fatal-truck-accident-lawyers-in-summerville/ | Written, fix pass |
+| What Is the Statute of Limitations for Wrongful Death in South Carolina | Answer page | /wrongful-death-attorneys-in-summerville/what-is-the-statute-of-limitations-for-wrongful-death-in-south-carolina/ | NEW December 9, 2026, SEMDash pass |
 
 The Catastrophic Injury and Pedestrian Accident parents have no children yet. Add children only when Search Console shows demand.
 
@@ -193,6 +199,7 @@ The Catastrophic Injury and Pedestrian Accident parents have no children yet. Ad
 | North Charleston Personal Injury Lawyers | co-charleston | /personal-injury-attorneys-in-charleston-county/north-charleston-personal-injury-lawyers/ | NEW city page |
 | Mount Pleasant Car Accident Lawyers | co-charleston | /personal-injury-attorneys-in-charleston-county/mount-pleasant-car-accident-lawyers/ | NEW city page |
 | West Ashley Car Accident Lawyers | co-charleston | /personal-injury-attorneys-in-charleston-county/west-ashley-car-accident-lawyers/ | NEW city page |
+| Charleston Car Accident Lawyers | co-charleston | /personal-injury-attorneys-in-charleston-county/charleston-car-accident-lawyers/ | NEW December 9, 2026, SEMDash pass Decision 1 |
 | Goose Creek Car Accident Lawyers | co-berkeley | /personal-injury-attorneys-in-berkeley-county/goose-creek-car-accident-lawyers/ | NEW city page, audit priority 1 |
 | Moncks Corner Car Accident Lawyers | co-berkeley | /personal-injury-attorneys-in-berkeley-county/moncks-corner-car-accident-lawyers/ | NEW city page |
 | Ladson Car Accident Lawyers | co-berkeley | /personal-injury-attorneys-in-berkeley-county/ladson-car-accident-lawyers/ | NEW city page |

@@ -132,7 +132,11 @@ SEMDash has no rank tracker. As a baseline, re-run the 24 Live SERP checks once 
 
 I recommend Option A. It is the largest local commercial keyword set in the data.
 
+**Approved and built December 9, 2026.** Daylin chose Option A. The page covers the city of Charleston itself: city police, campus police and Berkeley County side reports, I-26 and I-526, the James Island Expressway, Folly Road and Maybank Highway, the speed and belt rules, and rental, rideshare and uninsured claims. The county car page keeps its county-wide angle, and the build's cannibalization check passes.
+
 ### Decision 2. New Answer Pages
+
+**Approved and built December 9, 2026.** Daylin approved all four outlines below and the pages went ahead without the kit zip. Their sidecars were written in the session and need adding to the kit. The four-way page's H1 and slug became "Who Goes First at a Four-Way Stop in South Carolina", because "right of way at a four-way stop" repeats a word in the SEO title. The wrongful death page names neither of Tara's judgeships.
 
 The gap list and the People Also Ask boxes in the live Summerville SERPs point to four questions the site does not answer on a page of their own. Each would follow the answer page rules: the question is the H1 and the slug, and the first paragraph answers it in 40 to 60 words. Each would sit under its parent and use sources already in the repository where possible. Any new fact goes in the page sidecar, which needs the kit zip.
 

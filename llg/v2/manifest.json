@@ -517,6 +517,17 @@
   "note": ""
  },
  {
+  "id": "city-charleston-car",
+  "kind": "City page (county child)",
+  "h1": "Charleston Car Accident Lawyers",
+  "url": "/personal-injury-attorneys-in-charleston-county/charleston-car-accident-lawyers/",
+  "kp": "Charleston Car Accident Lawyers",
+  "words": 3200,
+  "status": "NEW 2026-12-09 city page, SEMDash pass Decision 1",
+  "parent": "co-charleston",
+  "note": ""
+ },
+ {
   "id": "city-north-charleston",
   "kind": "City page (county child)",
   "h1": "North Charleston Personal Injury Lawyers",
@@ -800,6 +811,50 @@
   "words": 1800,
   "status": "NEW, rewritten from the repo page with its errors fixed",
   "parent": "truck",
+  "note": ""
+ },
+ {
+  "id": "a-four-way",
+  "kind": "Answer page",
+  "h1": "Who Goes First at a Four-Way Stop in South Carolina",
+  "url": "/car-accident-attorneys-in-summerville/who-goes-first-at-a-four-way-stop-in-south-carolina/",
+  "kp": "who goes first at a four-way stop",
+  "words": 1800,
+  "status": "NEW 2026-12-09, SEMDash pass Decision 2",
+  "parent": "car",
+  "note": ""
+ },
+ {
+  "id": "a-dog-report",
+  "kind": "Answer page",
+  "h1": "Do You Have to Report a Dog Bite in South Carolina",
+  "url": "/dog-bite-attorneys-in-summerville/do-you-have-to-report-a-dog-bite-in-south-carolina/",
+  "kp": "do you have to report a dog bite in south carolina",
+  "words": 1800,
+  "status": "NEW 2026-12-09, SEMDash pass Decision 2",
+  "parent": "dog",
+  "note": ""
+ },
+ {
+  "id": "a-wd-sol",
+  "kind": "Answer page",
+  "h1": "What Is the Statute of Limitations for Wrongful Death in South Carolina",
+  "url": "/wrongful-death-attorneys-in-summerville/what-is-the-statute-of-limitations-for-wrongful-death-in-south-carolina/",
+  "kp": "statute of limitations for wrongful death",
+  "words": 1800,
+  "status": "NEW 2026-12-09, SEMDash pass Decision 2",
+  "parent": "wd",
+  "note": ""
+ },
+ {
+  "id": "a-slip-laws",
+  "kind": "Answer page",
+  "h1": "What Are South Carolina's Slip and Fall Laws",
+  "url": "/slip-and-fall-attorneys-in-summerville/what-are-south-carolinas-slip-and-fall-laws/",
+  "kp": "slip and fall laws",
+  "words": 1800,
+  "status": "NEW 2026-12-09, SEMDash pass Decision 2",
+  "parent": "slip",
   "note": ""
  },
  {

@@ -65,6 +65,7 @@ PHRASE_ALLOW = [
     ('COMMA_COMPOUND_SENTENCE_2', 'issued or renewed on or after'),  # no second clause
     ('AUXILIARY_DO_WITH_INCORRECT_VERB_FORM', 'Does Skipping a Helmet Hurt'),  # Frost moto approved H2, gerund subject, 2026-09-28
     ('HE_VERB_AGR', "What Are South Carolina's Minimum"),  # Frost a-at-fault approved H2, 'Limits' is the plural subject, 2026-09-28
+    ('HE_VERB_AGR', "What Are South Carolina's Slip and Fall Laws"),  # Frost a-slip-laws approved H1, 'Laws' is the plural subject, 2026-12-09
 ]
 
 def phrase_allowed(rule_id, context):

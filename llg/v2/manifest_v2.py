@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Manifest v7 (2026-09-28): Sept 15 spine + audit extras, per Daylin's decisions of 2026-09-28.
 Updated 2026-10-08: blog posts sit at the root with their full H1 as the slug, and the old /blog/ post addresses redirect.
+Updated 2026-12-09: the Charleston car accident city page and four answer pages from the SEMDash pass.
 Emits v2/manifest.json (every URL on the rebuilt site) and v2/redirects.json (every 301)."""
 import json, re
 P = {"car": "/car-accident-attorneys-in-summerville/", "truck": "/truck-accident-attorneys-in-summerville/",
@@ -61,6 +62,7 @@ CC = [("chs-car","charleston","Car Accident Lawyers in Charleston County","Writt
       ("brk-truck","berkeley","Truck Accident Lawyers in Berkeley County","Written, fix pass"),
       ("brk-moto","berkeley","Motorcycle Accident Lawyers in Berkeley County","Written, fix pass"),
       ("city-charleston","charleston","Charleston Personal Injury Lawyers","NEW city page"),
+      ("city-charleston-car","charleston","Charleston Car Accident Lawyers","NEW 2026-12-09 city page, SEMDash pass Decision 1"),
       ("city-north-charleston","charleston","North Charleston Personal Injury Lawyers","NEW city page"),
       ("city-mount-pleasant","charleston","Mount Pleasant Car Accident Lawyers","NEW city page"),
       ("city-west-ashley","charleston","West Ashley Car Accident Lawyers","NEW city page"),
@@ -92,6 +94,13 @@ AN = [("a-what-to-do","car","What to Do After a Car Accident in South Carolina")
       ("a-truck-liable","truck","Who Is Liable in a Truck Accident")]
 for id, k, h1 in AN:
     add(id, "Answer page", h1, P[k] + slug(h1) + "/", h1.lower(), 1800, "NEW, rewritten from the repo page with its errors fixed", parent=k)
+# Answer pages added 2026-12-09 from the SEMDash pass (SEO-SEMDASH-2026-12-09.md, Decision 2). Each carries its own keyphrase.
+AN2 = [("a-four-way","car","Who Goes First at a Four-Way Stop in South Carolina","who goes first at a four-way stop"),
+       ("a-dog-report","dog","Do You Have to Report a Dog Bite in South Carolina","do you have to report a dog bite in south carolina"),
+       ("a-wd-sol","wd","What Is the Statute of Limitations for Wrongful Death in South Carolina","statute of limitations for wrongful death"),
+       ("a-slip-laws","slip","What Are South Carolina's Slip and Fall Laws","slip and fall laws")]
+for id, k, h1, kp in AN2:
+    add(id, "Answer page", h1, P[k] + slug(h1) + "/", kp, 1800, "NEW 2026-12-09, SEMDash pass Decision 2", parent=k)
 # Language, index, legacy
 add("es", "Spanish page", "Abogado de Accidentes de Carro en Summerville", "/es/" + slug("Abogado de Accidentes de Carro en Summerville") + "/", "abogado de accidentes de carro en Summerville", 2500, "NEW, rewritten from the repo page")
 add("questions", "Question index", "Questions People Ask After an Accident in Summerville", "/questions/", "questions after an accident in Summerville", 800, "Rebuilt as a link index, no copied answers")
