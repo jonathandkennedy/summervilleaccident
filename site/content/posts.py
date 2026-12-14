@@ -1912,3 +1912,139 @@ p17 = post(hero_image='talk-to-a-north-charleston-car-accident-lawyer-about-the-
      related=[CARP, CARP + "/uninsured-motorist-coverage-in-south-carolina", CHS + "/north-charleston-personal-injury-lawyers",
               "hit-by-an-uninsured-driver-in-goose-creek-your-own-policy-may-be-the-answer"])
 faq_ld(p17, 'Questions North Charleston Drivers Ask About Borrowed-Car Crashes')
+
+# ----------------------------------------------------------------------------- 18. Ladson truck crashes, getting the dash cam video
+# December 14, 2026 draft from Legal Leads Group. Same conversion as the earlier posts: the office number in the site's
+# tel format replaced the draft's two phone links, its three site URLs became internal links, and its metadata block
+# stays out of the page copy. The title and description are the draft's own. The draft's Google Doc carried its own
+# photos, the cover and one each above H2s 3 and 4, with alt text set in each Canva design. The cover's alt text is
+# hero_caption, and the two in-article photos are listed in images.json under this post's slug.
+CODE_23_1 = "https://www.scstatehouse.gov/code/t23c001"
+SCDPS_FOIA = "https://scdps.sc.gov/media-and-public-information/freedom-information-act-foia-requests"
+CODE_30_4 = "https://www.scstatehouse.gov/code/t30c004.php"
+SCRCP_27 = "https://www.sccourts.org/resources/judicial-community/court-rules/civil/rule-27/"
+SCRCP_34 = "https://www.sccourts.org/resources/judicial-community/court-rules/civil/rule-34/"
+SCRCP_45 = "https://www.sccourts.org/resources/judicial-community/court-rules/civil/rule-45/"
+ECFR_395_8 = "https://www.ecfr.gov/current/title-49/section-395.8"
+ECFR_390_21 = "https://www.ecfr.gov/current/title-49/section-390.21"
+FMCSA_SAFER = "https://safer.fmcsa.dot.gov/CompanySnapshot.aspx"
+STOKES = "https://www.sccourts.org/media/opinions/HTMLFiles/COA/4078.htm"
+GPSI_DASHCAM = "https://www.gpsinsight.com/blog/how-many-hours-can-a-commercial-dash-cam-record/"
+SC511_FAQ = "https://www.511sc.org/static/contact_us.html"
+SC511_SUPPORT = "https://atis-support.iteris.com/support/solutions/articles/70000605155-traffic-camera-video-not-recorded"
+p18 = post(hero_image='talk-to-a-ladson-truck-accident-lawyer-before-the-video-is-gone.jpg',
+     hero_caption="A dashboard camera mounted on a windshield recording traffic on the road ahead",
+     category='Truck accidents', date='2026-12-14', modified='2026-12-14',
+     title='Ladson Truck Accident Lawyer - Get the Dash Cam Video',
+     description="A Ladson truck accident lawyer explains how long truck dash cams keep video, who can get body camera footage and how to save it. Book a free consultation.",
+     h1="How Does a Ladson Truck Accident Lawyer Get the Dash Cam Video Before It Is Erased?",
+     summary="Truck dash cams record over old footage within days. How a preservation letter, body camera requests under Section 23-1-240, SCDPS records and the court rules get the video after a Ladson crash.",
+     body=(
+         "<p>A Ladson truck accident lawyer gets dash cam video by sending the trucking company a written preservation demand within days. Fleet cameras typically record over old footage in a loop. Police body camera video is a separate request. Section 23-1-240 keeps it out of FOIA, but it lets the people recorded, and their attorneys, ask for it.</p>"
+         "<p>Frost Law Group handles truck crash claims from one office at 128 Linwood Lane in Summerville, a short drive from Ladson. Tara Frost is a former Dorchester County Magistrate Judge. Jack Frost spent 14 years with the Summerville Police Department and the Charleston County Sheriff's Office. This guide covers each camera that may have caught your wreck and who holds the footage.</p>"
+         "<p>If a semi or delivery truck hit you in Ladson, call Frost First at " + TEL + " for a free consultation. The sooner someone asks for the video, the more of it is likely to still exist.</p>"
+         "<h2>How Long Does a Truck's Dash Cam Keep Video After a Ladson Crash?</h2>"
+         "<p>Often only a few days. GPS Insight, a fleet telematics company, says most commercial dash cams can record continuously for 10 to 50 hours before old footage is overwritten. A truck running I-26 past Exit 203 ten hours a day can fill that in one to five working days. The <a href=\"[[truck-accident-attorneys-in-summerville]]\">truck accident attorneys at Frost Law Group</a> treat that loop as the first deadline in any semi crash.</p>"
+         "<p>The real window for your crash depends on the camera model and how the fleet set it up. Storage size, resolution and recording mode all change the hours. Only the carrier's own settings reveal the cutoff for the truck that hit you. That's why the request has to reach the company itself, not only its insurance adjuster.</p>"
+         "<h3>Loop Recording and Event Clips</h3>"
+         "<p>Most fleet cameras work two ways at once. The continuous recording sits on the camera until newer video pushes it out. GPS Insight notes that footage triggered by harsh braking or a collision is usually locked so it is not overwritten. That clip may run only seconds around the trigger, though. The minutes before the crash often live only in the loop, and a short clip may not show whether the driver was tailgating on US 78.</p>"
+         "<h3>Why Federal Trucking Rules Do Not Keep the Video</h3>"
+         "<p>Federal rules make carriers keep many records, but camera video is not one of them. Under 49 CFR 395.8(k)(1), a motor carrier must keep each driver's records of duty status and supporting documents for at least six months. No section of the Federal Motor Carrier Safety Regulations sets a retention period for dash cam footage. So the video can vanish long before the logbook does. Whether its loss hurts the carrier later turns on South Carolina's spoliation rules, covered below.</p>"
+         "<h2>The Preservation Letter a Ladson Truck Accident Lawyer Sends in the First Days</h2>"
+         "<p>A preservation letter is a written notice to the trucking company that a claim is coming and that it must keep the evidence. It goes to the carrier, its safety department and, when known, its insurer. It names the truck, the trailer, the driver and the date, time and place of the crash. The letter does not force anyone to hand over video. It puts the company on notice, which can change how a court views footage that disappears afterward.</p>"
+         "<p>Timing drives everything here. A letter mailed three weeks after a crash near Exit 203 may land after the loop has already turned over. So these letters often go out by email and overnight delivery in the first days. What a letter accomplishes still depends on what the fleet's system holds when it arrives.</p>"
+         "<h3>What the Letter Asks the Carrier to Keep</h3>"
+         "<p>A useful letter is specific, because a vague request invites arguments later about what the company was told to save. A typical letter covers items like these.</p>"
+         "<ul><li>It asks for the full continuous recording from every camera on the tractor, not just the event clip.</li><li>It asks for telematics data for the trip, including GPS location, speed and hard-braking alerts.</li><li>It asks for the driver's records of duty status and electronic logging device data.</li><li>It asks the carrier to download the engine control module before anyone repairs or sells the truck.</li></ul>"
+         "<h3>Finding the Carrier From the USDOT Number</h3>"
+         "<p>You can't send a letter to a company you can't name. Under 49 CFR 390.21, a commercial truck must display the carrier's legal or trade name and its USDOT number on both sides of the power unit. A photo of the cab door at the scene often supplies both. The USDOT number then pulls up the carrier's registered address in FMCSA's public SAFER Company Snapshot. If the truck was leased or hauling for someone else, the shipping papers may point to a second company that should get its own letter.</p>"
+         "<h3>What Happens if the Carrier Lets the Video Record Over?</h3>"
+         "<p>The jury may be told it can hold the missing video against the company. In Stokes v. Spartanburg Regional Medical Center, decided in 2006, the South Carolina Court of Appeals ordered a new trial because the judge failed to give a spoliation charge. That charge would have let jurors draw a negative inference when a party fails to preserve material evidence for trial. Whether a judge gives it in your case depends on how the footage was lost and what explanation the company offers.</p>"
+         "<h4>An Adverse Inference Instruction</h4>"
+         "<p>An adverse inference instruction does not decide the case. It tells jurors they may, but are not required to, infer that the lost evidence would have hurt the party that lost it. The Stokes court described that kind of permissive charge. A carrier that got a preservation letter and still let the loop run will likely have a harder time explaining the loss than one that never heard about the crash.</p>"
+         "<h4>Rule 37 Sanctions and the Good-Faith Exception</h4>"
+         "<p>Once a lawsuit is filed, South Carolina Rule of Civil Procedure 37 lets a judge sanction a party that disobeys a discovery order, including by treating designated facts as established. Rule 37(f) adds a limit. Absent exceptional circumstances, a court may not sanction a party for electronic information lost through the routine, good-faith operation of its system. A camera overwriting itself sounds routine. After a preservation letter, letting the loop run may be much harder to call good faith.</p>"
+         "<h2>Can You Get a Deputy's or Trooper's Body Camera Video in South Carolina?</h2>"
+         f"<p>Yes, but not through an open records request. <a href=\"{CODE_23_1}\" rel=\"noopener\" target=\"_blank\">Section 23-1-240 of the South Carolina Code</a> says body-worn camera data is not a public record subject to disclosure under the Freedom of Information Act. The same section lets certain people request and receive it under the civil or criminal procedure rules or a court order. An agency may also release it in its discretion.</p>"
+         "<p>The deputy or trooper who answered your Ladson crash may have worn a camera. That footage can show the scene minutes after impact and the truck driver's first statements. It is often the only neutral video of the aftermath. How much of it exists depends on the agency's equipment and its own retention schedule.</p>"
+         "<h3>Who Section 23-1-240 Lets Request the Footage</h3>"
+         "<p>Subsection (G)(5) names the people who may request and receive body camera data. The list is narrower than many people expect. It includes these groups.</p>"
+         "<ul><li>A person who is the subject of the recording may request it.</li><li>A criminal defendant may request it when it is relevant to a pending criminal action.</li><li>A civil litigant may request it when it is relevant to a pending civil action.</li><li>A parent or legal guardian of a minor or incapacitated person in the first two groups may request it.</li><li>An attorney for any of these people may request it.</li></ul>"
+         "<p>If the camera recorded you at the scene, you may count as a subject of the recording before any lawsuit is filed. Whether you qualify turns on what the footage actually shows.</p>"
+         "<h3>Highway Patrol Video Through SCDPS</h3>"
+         f"<p>Troopers with the South Carolina Highway Patrol work many crashes on I-26 and US 78. The <a href=\"{SCDPS_FOIA}\" rel=\"noopener\" target=\"_blank\">South Carolina Department of Public Safety FOIA page</a> says body camera footage is never released under FOIA. It points requesters to the court rules, a court order, a Rule 5 request in a criminal case or a subpoena instead. Other crash materials go through the regular SCDPS request process, with fees that depend on what you ask for.</p>"
+         "<h4>Routine Crash Video and Photographs</h4>"
+         "<p>For an ordinary collision, SCDPS lists the collision report, photographs if available and videotape if available among the materials it can release. Its fee schedule charges $15 per disc for non-MAIT video and $20 per incident for non-MAIT photographs. A crash request must attach both sides of the TR-310 collision report. You can get that report from SCDMV on Form FR-50 before you ask SCDPS for anything else.</p>"
+         "<h4>MAIT Materials at $100 per Item</h4>"
+         "<p>The Multidisciplinary Accident Investigation Team does not investigate every crash. When it does, SCDPS asks requesters to allow at least eight weeks for its materials. Each MAIT item costs $100. The team's file can include the report, a scene diagram, photographs, video, audio, Event Data Recorder data and drone items.</p>"
+         "<h5>Event Data Recorder Downloads</h5>"
+         "<p>An Event Data Recorder can capture data such as speed and braking in the seconds around a crash. When MAIT downloads it, SCDPS lists that data as its own MAIT item. The truck's engine control module may hold similar data, so the preservation letter should ask the carrier to save it too. What any download shows depends on the vehicle and whether the crash triggered a recording.</p>"
+         "<h5>Scene Mapping and Drone Images</h5>"
+         "<p>MAIT can map a scene and capture images from a small unmanned aircraft, which SCDPS lists as sUAV items. A diagram built from that mapping can show final rest positions, tire marks and debris that disappear once the road reopens. Drone photos can show a whole stretch of College Park Road in one frame. Those items cost $100 each, like other MAIT materials.</p>"
+         "<h4>Dispatch Recordings Kept 180 Days</h4>"
+         "<p>Radio dispatch recordings can capture the first calls about a crash and when units arrived. SCDPS says dispatch tapes are available only up to 180 days from the date of recording. Tapes and logs cost $28 each. After six months the audio may be gone for good, so the clock matters even for public records.</p>"
+         "<h3>Which Agency Holds the Video Depends on the County Line</h3>"
+         "<p>Ladson has no town police department. Under Section 56-5-1260, a driver in an injury crash outside a city must notify the county sheriff or the nearest Highway Patrol office, so the footage sits with whichever agency responded. Ladson spreads across Berkeley, Charleston and Dorchester counties. The address 200 College Park Road is in Berkeley County, and Exchange Park at 9850 Highway 78 is in Charleston County. But 3800 Ladson Road sits inside North Charleston city limits, where the North Charleston Police Department takes the report. The firm's <a href=\"[[personal-injury-attorneys-in-berkeley-county/ladson-car-accident-lawyers]]\">Ladson car accident lawyers page</a> covers more of the local roads and agencies.</p>"
+         "<h2>Traffic Cameras and Business Video Along College Park Road, Ladson Road and US 78</h2>"
+         "<p>Many crash victims assume a traffic camera caught the wreck. On the interstate, that assumption usually fails. The SC 511 support site, run for the South Carolina Department of Transportation, states that SCDOT does not record any traffic camera streams. The cameras feed live video to traffic managers, and nothing is saved for later.</p>"
+         "<p>Private cameras are a different story. Gas stations, warehouses and homes along College Park Road, Ladson Road and US 78 often point cameras toward the street. Those systems usually overwrite themselves too. Whether a given business still has footage depends on its own equipment and settings.</p>"
+         "<h3>SCDOT Cameras on I-26 Stream but Do Not Record</h3>"
+         "<p>If your crash happened near I-26 Exit 203, a live SCDOT camera may have been pointed at the lanes. Because SCDOT does not record those streams, a public records request for crash footage will likely turn up nothing. A written answer that no video exists can still help. It closes off one source and keeps the search focused on cameras that do record.</p>"
+         "<h3>Store, Warehouse and Doorbell Cameras</h3>"
+         "<p>Business and home video is often the most perishable evidence in a truck case. An owner who is not part of the case may not think to save it, though many will help if asked early. A quick canvass usually checks these sources.</p>"
+         "<ul><li>Gas stations and convenience stores often have cameras on their pumps and entrances that catch the road.</li><li>Distribution warehouses and truck yards may record their gates, which can show the truck leaving or arriving.</li><li>Homes on nearby side streets may have doorbell cameras that captured the sound or flash of the impact.</li></ul>"
+         "<h2>Getting the Video Through a Lawsuit in Berkeley, Charleston or Dorchester County</h2>"
+         "<p>When a carrier will not share its video voluntarily, the court rules give you ways to get it. The county where the case is filed decides the courthouse. Berkeley County cases go to 300-B California Avenue in Moncks Corner, and Charleston County cases go to the Judicial Center at 100 Broad Street, both in the Ninth Judicial Circuit. Dorchester County cases are heard at 5200 East Jim Bilton Boulevard in St. George, in the First Judicial Circuit.</p>"
+         "<p>The South Carolina Rules of Civil Procedure apply the same way in all three counties. Three of them matter most for video, and a judge settles disputes about how far each one reaches.</p>"
+         "<h3>Rule 34 Requests to the Trucking Company</h3>"
+         "<p>SCRCP Rule 34 lets any party ask another party to produce documents and electronically stored information in its possession, custody or control. The request may name the form for electronic data, such as native video files with their metadata. The carrier generally has 30 days to respond, though a defendant may take 45 days from the day you serve it with the summons and complaint. A fight over the response goes to the judge under Rule 37.</p>"
+         "<h3>Rule 45 Subpoenas to Businesses and Other Nonparties</h3>"
+         "<p>A gas station or warehouse that is not a party cannot be served with a Rule 34 request. Rule 34(c) sends nonparties to Rule 45 instead. Under Rule 45, an attorney may issue and sign a subpoena as an officer of the court, and the subpoena may specify the form for electronic files. A copy of a subpoena for documents must go to every party at least ten days before the compliance date.</p>"
+         "<h3>A Rule 27 Petition Before the Lawsuit Is Filed</h3>"
+         "<p>Sometimes a suit cannot be filed right away. Rule 27 lets a person who expects to be a party file a verified petition to perpetuate testimony in the circuit where an expected adverse party lives. If the court finds that acting now may prevent a failure or delay of justice, it can authorize depositions and make orders of the kind Rule 34 allows. It is a narrow tool, not a way to get discovery before suit, and whether it fits depends on why the suit cannot be filed yet.</p>"
+         "<h2>What if Your Own Dash Cam Recorded the Truck Crash?</h2>"
+         "<p>Save it, and expect the trucking company to ask for it. SCRCP Rule 34 works both ways, so once a suit is filed, the carrier can request your video just as you can request theirs. Your footage can show the truck's lane change or following distance. It can also show your own speed and position, which the other side will study closely.</p>"
+         "<p>Most consumer dash cams loop the same way fleet cameras do. A card left in the camera keeps recording after the crash, and the key minutes can be gone within hours. What your camera saves on its own depends on its model and settings.</p>"
+         "<h3>Saving the Memory Card</h3>"
+         "<p>Pull the memory card or stop the recording as soon as it is safe. Copy the full original file, not a phone video of the screen, and keep the card itself in a labeled envelope. Many cameras lock a clip when they sense an impact, but that clip may be short. The longer loop before it may show the truck's approach from a mile back on US 78.</p>"
+         "<h3>Video That Shows Your Own Driving</h3>"
+         "<p>Don't delete a video because it shows you made a mistake. South Carolina follows modified comparative negligence under Nelson v. Concrete Supply Co., decided in 1991. You can still recover if your negligence is not greater than that of the defendants combined, with your award reduced by your share. Deleting footage after a crash can create a spoliation problem for you, and how a jury weighs your own driving depends on everything else the evidence shows.</p>"
+         "<h2>Questions Ladson Drivers Ask About Truck Crash Video</h2>"
+         "<p>People hurt in truck crashes around Ladson tend to ask the same handful of questions once they learn how fast video disappears. The short answers below are general information, not advice for your case. The facts of your own crash, including which agency responded and which company owned the truck, may change any of them.</p>"
+         "<h3>How Long Do I Have to File a Truck Accident Lawsuit in South Carolina?</h3>"
+         "<p>Section 15-3-530(5) of the South Carolina Code generally gives you three years from the crash to sue for personal injuries. Video is usually gone long before that deadline, so the evidence clock runs much faster than the legal one. Exceptions can shorten or extend the time, so check your own dates early.</p>"
+         "<h3>Can I Get the Body Camera Video Myself Without a Lawyer?</h3>"
+         "<p>Possibly. Section 23-1-240(G)(5) lets a person who is the subject of the recording request it, and an agency may also release footage in its discretion. Each agency handles these requests its own way, so expect some back and forth.</p>"
+         "<h3>Does the Trucking Company Have to Show Me Its Dash Cam Video Before I Sue?</h3>"
+         "<p>Generally no. Under SCRCP Rule 34, document requests begin after a lawsuit is filed, so before suit the carrier shares video only if it chooses to. A preservation letter does not force production, but it puts the company on notice to keep the footage for later.</p>"
+         "<h3>How Fast Does an Agency Have to Answer a Records Request?</h3>"
+         "<p>Under Section 30-4-30(C), a public body must decide a written FOIA request within 10 business days, or 20 for records over 24 months old. If it grants the request, it generally has 30 calendar days to provide the records, or 35 for older ones. Body camera footage falls under Section 23-1-240, so these deadlines may not apply to it.</p>"
+         "<h2>Talk to a Ladson Truck Accident Lawyer Before the Video Is Gone</h2>"
+         "<p>Every day after a truck crash, some camera is recording over the minutes you need. A Ladson truck accident lawyer can send the preservation letters, request the trooper or deputy footage and look for private video while it still exists.</p>"
+         "<p>Frost Law Group offers a free consultation from its Summerville office at 128 Linwood Lane. Call Frost First at " + TEL + ", day or night, to talk through what happened.</p>"
+         "<p>Every case turns on its own facts, and prior results do not guarantee a similar outcome. If you would rather write than call, send the details through the firm's <a href=\"[[contact]]\">contact page</a>.</p>"
+     ),
+     sources=[("S.C. Code § 23-1-240 (body-worn camera data)", CODE_23_1, False),
+              ("S.C. Code § 56-5-1260 (notice of a crash)", CODE_56_5, False),
+              ("S.C. Code § 30-4-30 (FOIA response times)", CODE_30_4, False),
+              ("S.C. Code § 15-3-530 (filing deadlines)", CODE_15_3, False),
+              ("SCRCP Rule 27 (perpetuating testimony before an action)", SCRCP_27, False),
+              ("SCRCP Rule 34 (production of documents and electronically stored information)", SCRCP_34, False),
+              ("SCRCP Rule 37 (sanctions and electronically stored information)", SCRCP_37, False),
+              ("SCRCP Rule 45 (subpoenas)", SCRCP_45, False),
+              ("49 C.F.R. § 395.8 (records of duty status)", ECFR_395_8, False),
+              ("49 C.F.R. § 390.21 (carrier name and USDOT number markings)", ECFR_390_21, False),
+              ("FMCSA SAFER Company Snapshot", FMCSA_SAFER, False),
+              ("Stokes v. Spartanburg Regional Medical Center, S.C. Ct. App. Op. No. 4078 (2006)", STOKES, False),
+              ("Nelson v. Concrete Supply Co., 303 S.C. 243 (1991)", NELSON, False),
+              ("S.C. Department of Public Safety, FOIA requests and fees", SCDPS_FOIA, False),
+              ("SCDMV, collision reports", DMV_REPORTS, False),
+              ("SC 511, frequently asked questions on traffic cameras", SC511_FAQ, False),
+              ("SC 511 support, traffic camera video not recorded", SC511_SUPPORT, True),
+              ("GPS Insight, how many hours a commercial dash cam can record", GPSI_DASHCAM, True),
+              ("S.C. Judicial Branch, Berkeley County courthouse", SCCOURTS_BERKELEY, False),
+              ("S.C. Judicial Branch, Charleston County courthouse", SCCOURTS_CHARLESTON, False),
+              ("S.C. Judicial Branch, Dorchester County courthouse", SCCOURTS_DORCHESTER, False)],
+     related=[TRUCKP, BERK + "/truck-accident-lawyers-in-berkeley-county", BERK + "/ladson-car-accident-lawyers",
+              "how-does-a-north-charleston-truck-accident-lawyer-figure-out-what-your-claim-is-worth"])
+faq_ld(p18, 'Questions Ladson Drivers Ask About Truck Crash Video')
