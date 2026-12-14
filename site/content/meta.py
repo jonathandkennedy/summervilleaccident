@@ -81,4 +81,8 @@ META = {
     # keyphrase | CTA form.
     "can-a-north-charleston-car-accident-lawyer-go-after-the-owner-when-the-driver-who-hit-you-borrowed-the-car": ("North Charleston Car Accident Lawyer | Ask Who Pays",
         "Hit by someone driving another person's car? A North Charleston car accident lawyer explains the owner's policy, excluded drivers and rentals. Call today."),
+    # December 14, 2026 post. The title and description are the draft's own metadata. The title splits the keyphrase
+    # from the call to action with a spaced hyphen, as the draft wrote it, instead of a pipe.
+    "how-does-a-ladson-truck-accident-lawyer-get-the-dash-cam-video-before-it-is-erased": ("Ladson Truck Accident Lawyer - Get the Dash Cam Video",
+        "A Ladson truck accident lawyer explains how long truck dash cams keep video, who can get body camera footage and how to save it. Book a free consultation."),
 }
