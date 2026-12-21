@@ -2057,6 +2057,15 @@ faq_ld(p18, 'Questions Ladson Drivers Ask About Truck Crash Video')
 # hero_caption, and the three in-article photos are listed in images.json under this post's slug.
 CODE_15_5_LINK = "https://www.scstatehouse.gov/code/t15c005"
 ADR_RULE_5 = "https://www.sccourts.org/resources/judicial-community/court-rules/adr/rule-5/"
+ADR_RULE_3 = "https://www.sccourts.org/resources/judicial-community/court-rules/adr/rule-3/"
+ADR_RULE_6 = "https://www.sccourts.org/resources/judicial-community/court-rules/adr/rule-6/"
+SCACR_404 = "https://www.sccourts.org/resources/judicial-community/court-rules/appellate/rule-404/"
+SCRCP_30 = "https://www.sccourts.org/resources/judicial-community/court-rules/civil/rule-30/"
+BOONE = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/25283.htm"
+CPD_REPORTS_FAQ = "https://www.charleston-sc.gov/Faq.aspx?QID=66"
+DANIEL_ISLAND = "https://www.charleston-sc.gov/DocumentCenter/View/32305/0822-DINA-Spotlight-p1"
+SEC_UBER = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001543151"
+SEC_LYFT = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001759509"
 
 p19 = post(hero_image='reach-a-charleston-rideshare-accident-lawyer-without-a-trip-back.jpg',
      hero_caption="Traveler with a blue suitcase climbing into the back seat of a black car",
@@ -2076,20 +2085,20 @@ p19 = post(hero_image='reach-a-charleston-rideshare-accident-lawyer-without-a-tr
          "<p>Start with the rideshare policy. Section 58-23-1630(C) requires at least $1,000,000 in primary liability coverage while a driver is engaged in a prearranged ride. Under Section 58-23-1610, that ride begins when the driver accepts the request. It ends when the last rider leaves the car. Where you live has nothing to do with those limits.</p>"
          "<p>Your own auto policy back home can matter too. Its terms depend on your insurer and your state's rules, so nobody can promise what it covers without reading it. Send the declarations page to your lawyer early. That one document answers a lot of questions before they turn into arguments.</p>"
          "<h3>What the Rideshare Policy Has to Do</h3>"
-         "<p>Section 58-23-1630(E) says the rideshare company's coverage cannot depend on a personal auto insurer first denying the claim. Under subsection (H), the driver must tell interested parties, insurers and police whether they were logged on or on a prearranged ride when the crash happened. That answer picks the coverage tier, so get it in writing. If the driver's own coverage lapsed, subsection (D) makes the company's insurer provide the required coverage from the first dollar of the claim.</p>"
+         "<p>Section 58-23-1630(E) says the rideshare company's coverage cannot depend on a personal auto insurer first denying the claim. Under subsection (H), the driver must tell directly interested parties, insurers and the investigating officers, when asked, whether they were logged on or on a prearranged ride when the crash happened. That answer picks the coverage tier, so get it in writing. If the driver's own coverage lapsed, subsection (D) makes the company's insurer provide the required coverage from the first dollar of the claim.</p>"
          "<h3>Coverage You Bring From Home</h3>"
          "<p>Your own policy may still reach you in someone else's car. Some auto policies cover the named insured as a passenger, but the wording varies by state and by insurer. Two coverages tend to matter most after a Charleston rideshare crash. Read the declarations page first, before you talk with any adjuster. Then read the definitions section that says who counts as an insured.</p>"
          "<h4>Medical Payments or PIP Coverage</h4>"
          "<p>Depending on the policy, medical payments coverage and personal injury protection can pay early medical bills before anyone proves fault. Some states require PIP and others don't. If your policy has either one, that money may arrive long before the rideshare claim settles. Check how fast your insurer wants notice and bills.</p>"
          "<h4>Underinsured Motorist Coverage</h4>"
-         "<p>South Carolina's rideshare statute requires uninsured motorist coverage on the rideshare policy. Section 58-23-1630 never mentions underinsured motorist coverage. So if another driver caused the crash and carried too little insurance, the underinsured coverage on your own policy may be the next layer to check. Whether it applies to a paying passenger turns on your policy's language.</p>"
+         "<p>South Carolina's rideshare statute requires uninsured motorist coverage whenever the driver is logged on or giving a ride. Section 58-23-1630 never mentions underinsured motorist coverage. So if another driver caused the crash and carried too little insurance, the underinsured coverage on your own policy may be the next layer to check. Whether it applies to a paying passenger turns on your policy's language.</p>"
          "<h2>Where a Charleston Rideshare Accident Lawyer Files Your Case When You Live Elsewhere</h2>"
          f"<p>Usually in a South Carolina circuit court. <a href=\"{CODE_15_5_LINK}\" rel=\"noopener\" target=\"_blank\">Section 15-5-150</a> lets a plaintiff who doesn't live in South Carolina sue a corporation formed in another state when the cause of action arose here. Uber and Lyft are both Delaware corporations, according to their SEC filings. A crash on a Charleston street meets that test.</p>"
          "<p>Why spell this out? Section 15-5-150 limits when a nonresident can sue an out-of-state company in South Carolina at all. The crash location is what opens the door for a visitor. The right defendants and the right court still depend on who did what, so treat this as a starting point.</p>"
          "<h3>Which County Courthouse Hears the Case</h3>"
          "<p>Section 15-7-30 sets venue. A case against a South Carolina driver goes where the driver lived when the crash happened or where most of the conduct occurred. A foreign corporation authorized to do business in South Carolina can be sued where most of the conduct occurred or at its principal place of business in the state. With more than one defendant, subsection (B) allows any county that works for one of them.</p>"
          "<p>For a Charleston crash, that tends to leave a short list.</p>"
-         "<ul><li>A crash on the peninsula or in West Ashley points to the Charleston County Courthouse at 100 Broad Street, in the Ninth Judicial Circuit.</li><li>A crash on Daniel Island can point to Berkeley County, which covers the whole island and shares that circuit.</li><li>A driver who lives in Dorchester or Berkeley County can also be sued in the county where they live.</li></ul>"
+         "<ul><li>A crash on the peninsula or in West Ashley points to the Charleston County Courthouse at 100 Broad Street, in the Ninth Judicial Circuit.</li><li>A crash on Daniel Island can point to Berkeley County. The island is part of the City of Charleston, but it sits in Berkeley County, which shares that circuit.</li><li>A driver who lives in Dorchester or Berkeley County can also be sued in the county where they live.</li></ul>"
          "<p>The firm's <a href=\"[[personal-injury-attorneys-in-charleston-county/charleston-personal-injury-lawyers]]\">Charleston personal injury lawyers</a> page covers the city's police teams and court details in more depth.</p>"
          "<h3>Can the Case Move to Federal Court?</h3>"
          "<p>Defendants sometimes try. Under 28 U.S.C. § 1332(a), federal district courts hear cases between citizens of different states when more than $75,000 is at stake. A visitor suing out-of-state companies can look like that kind of case at first glance. Two rules decide what actually happens, and both turn on the defendants' citizenship. Here is how each rule works in a rideshare case.</p>"
@@ -2149,10 +2158,19 @@ p19 = post(hero_image='reach-a-charleston-rideshare-accident-lawyer-without-a-tr
               ("S.C. Code § 15-78-110 (Tort Claims Act deadline)", CODE_15_78, False),
               ("28 U.S.C. § 1332 (diversity jurisdiction)", USC_1332, False),
               ("28 U.S.C. § 1441 (removal and the forum-defendant rule)", USC_1441, False),
+              ("SCACR Rule 404 (lawyers admitted pro hac vice)", SCACR_404, False),
+              ("SCRCP Rule 30 (depositions, including by telephone)", SCRCP_30, False),
+              ("SC ADR Rule 3 (cases subject to mediation)", ADR_RULE_3, False),
               ("SC ADR Rule 5 (mediation conferences and online dispute resolution)", ADR_RULE_5, False),
+              ("SC ADR Rule 6 (who must attend mediation)", ADR_RULE_6, False),
+              ("Boone v. Boone, 345 S.C. 8 (2001)", BOONE, False),
               ("Nelson v. Concrete Supply Co., 303 S.C. 243 (1991)", NELSON, False),
+              ("SEC EDGAR, Uber Technologies, Inc. company filings", SEC_UBER, False),
+              ("SEC EDGAR, Lyft, Inc. company filings", SEC_LYFT, False),
               ("Charleston International Airport, ground transportation", CHS_GROUND, False),
+              ("City of Charleston, police report requests", CPD_REPORTS_FAQ, False),
               ("SCDMV, collision reports", DMV_REPORTS, False),
+              ("City of Charleston, Daniel Island neighborhood spotlight", DANIEL_ISLAND, False),
               ("S.C. Judicial Branch, Charleston County courthouse", SCCOURTS_CHARLESTON, False),
               ("S.C. Judicial Branch, Berkeley County courthouse", SCCOURTS_BERKELEY, False)],
      related=[RIDEP, RIDEP + "/uber-accident-lawyers-in-summerville", RIDEP + "/lyft-accident-lawyers-in-summerville",
