@@ -2048,3 +2048,131 @@ p18 = post(hero_image='talk-to-a-ladson-truck-accident-lawyer-before-the-video-i
      related=[TRUCKP, BERK + "/truck-accident-lawyers-in-berkeley-county", BERK + "/ladson-car-accident-lawyers",
               "how-does-a-north-charleston-truck-accident-lawyer-figure-out-what-your-claim-is-worth"])
 faq_ld(p18, 'Questions Ladson Drivers Ask About Truck Crash Video')
+
+# ----------------------------------------------------------------------------- 19. Charleston rideshare crashes, handling the claim from home
+# December 21, 2026 draft from Legal Leads Group. Same conversion as the earlier posts: the office number in the site's
+# tel format replaced the draft's two phone links, its three site URLs became internal links, and its metadata block
+# stays out of the page copy. The title and description are the draft's own. The draft's Google Doc carried its own
+# photos, the cover and one each above H2s 2, 3 and 5, with alt text set in the Doc. The cover's alt text is
+# hero_caption, and the three in-article photos are listed in images.json under this post's slug.
+CODE_15_5_LINK = "https://www.scstatehouse.gov/code/t15c005"
+ADR_RULE_5 = "https://www.sccourts.org/resources/judicial-community/court-rules/adr/rule-5/"
+ADR_RULE_3 = "https://www.sccourts.org/resources/judicial-community/court-rules/adr/rule-3/"
+ADR_RULE_6 = "https://www.sccourts.org/resources/judicial-community/court-rules/adr/rule-6/"
+SCACR_404 = "https://www.sccourts.org/resources/judicial-community/court-rules/appellate/rule-404/"
+SCRCP_30 = "https://www.sccourts.org/resources/judicial-community/court-rules/civil/rule-30/"
+BOONE = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/25283.htm"
+CPD_REPORTS_FAQ = "https://www.charleston-sc.gov/Faq.aspx?QID=66"
+DANIEL_ISLAND = "https://www.charleston-sc.gov/DocumentCenter/View/32305/0822-DINA-Spotlight-p1"
+SEC_UBER = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001543151"
+SEC_LYFT = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001759509"
+
+p19 = post(hero_image='reach-a-charleston-rideshare-accident-lawyer-without-a-trip-back.jpg',
+     hero_caption="Traveler with a blue suitcase climbing into the back seat of a black car",
+     category='Rideshare accidents', date='2026-12-21', modified='2026-12-21',
+     title='Charleston Rideshare Accident Lawyer | Start From Home',
+     description="Hurt in a Charleston Uber or Lyft and already home? See how a Charleston rideshare accident lawyer can handle your claim from afar. Call Frost First today.",
+     h1="Can a Charleston Rideshare Accident Lawyer Handle Your Claim After You Go Home?",
+     summary="Hurt in a Charleston Uber or Lyft and already back home in another state? Which state's law applies, whose insurance pays, where the case is filed and when a trip back to Charleston comes up.",
+     body=(
+         "<p>Yes. A Charleston rideshare accident lawyer can run most of an Uber or Lyft injury claim while you recover in another state. South Carolina law still governs a Charleston crash, and Section 15-5-150 lets a nonresident sue an out-of-state company here. Phone depositions and video mediation need consent or court approval. Trial is the likeliest trip back.</p>"
+         "<p>Frost Law Group handles Uber and Lyft injury claims from one office at 128 Linwood Lane in Summerville. Tara Frost is a former Dorchester County Magistrate Judge. Jack Frost spent 14 years with the Summerville Police Department and the Charleston County Sheriff's Office. This guide is for the rider who flew home after a Charleston crash and wants to know what still has to happen in South Carolina.</p>"
+         "<p>Hurt in a Charleston rideshare and already back home? Call Frost First at " + TEL + " for a free consultation by phone.</p>"
+         "<h2>Which State's Law Covers a Visitor Hurt in a Charleston Uber or Lyft?</h2>"
+         "<p>South Carolina's. In Boone v. Boone, 345 S.C. 8 (2001), the state Supreme Court said the law of the state where the injury happened governs a tort claim. So a crash on King Street, or on the ride out of the pickup zones at Charleston International Airport, runs on South Carolina rules. It doesn't matter that you live in Ohio or booked the trip on an Ohio phone. The <a href=\"[[rideshare-accident-attorneys-in-summerville]]\">rideshare accident attorneys at Frost Law Group</a> work these claims under those rules.</p>"
+         "<p>Fault is where that choice shows up first. South Carolina uses modified comparative negligence under Nelson v. Concrete Supply Co., 303 S.C. 243 (1991). An injured person can recover if their share of fault is not greater than the defendants' combined share. The award then drops by that share. A back-seat passenger who did nothing to cause the crash may carry no fault at all. The rule still decides how two drivers split the blame. Unusual facts can raise other choice-of-law questions, so a lawyer should look at yours.</p>"
+         "<h2>Whose Insurance Pays When the Injured Rider Lives Out of State?</h2>"
+         "<p>Start with the rideshare policy. Section 58-23-1630(C) requires at least $1,000,000 in primary liability coverage while a driver is engaged in a prearranged ride. Under Section 58-23-1610, that ride begins when the driver accepts the request. It ends when the last rider leaves the car. Where you live has nothing to do with those limits.</p>"
+         "<p>Your own auto policy back home can matter too. Its terms depend on your insurer and your state's rules, so nobody can promise what it covers without reading it. Send the declarations page to your lawyer early. That one document answers a lot of questions before they turn into arguments.</p>"
+         "<h3>What the Rideshare Policy Has to Do</h3>"
+         "<p>Section 58-23-1630(E) says the rideshare company's coverage cannot depend on a personal auto insurer first denying the claim. Under subsection (H), the driver must tell directly interested parties, insurers and the investigating officers, when asked, whether they were logged on or on a prearranged ride when the crash happened. That answer picks the coverage tier, so get it in writing. If the driver's own coverage lapsed, subsection (D) makes the company's insurer provide the required coverage from the first dollar of the claim.</p>"
+         "<h3>Coverage You Bring From Home</h3>"
+         "<p>Your own policy may still reach you in someone else's car. Some auto policies cover the named insured as a passenger, but the wording varies by state and by insurer. Two coverages tend to matter most after a Charleston rideshare crash. Read the declarations page first, before you talk with any adjuster. Then read the definitions section that says who counts as an insured.</p>"
+         "<h4>Medical Payments or PIP Coverage</h4>"
+         "<p>Depending on the policy, medical payments coverage and personal injury protection can pay early medical bills before anyone proves fault. Some states require PIP and others don't. If your policy has either one, that money may arrive long before the rideshare claim settles. Check how fast your insurer wants notice and bills.</p>"
+         "<h4>Underinsured Motorist Coverage</h4>"
+         "<p>South Carolina's rideshare statute requires uninsured motorist coverage whenever the driver is logged on or giving a ride. Section 58-23-1630 never mentions underinsured motorist coverage. So if another driver caused the crash and carried too little insurance, the underinsured coverage on your own policy may be the next layer to check. Whether it applies to a paying passenger turns on your policy's language.</p>"
+         "<h2>Where a Charleston Rideshare Accident Lawyer Files Your Case When You Live Elsewhere</h2>"
+         f"<p>Usually in a South Carolina circuit court. <a href=\"{CODE_15_5_LINK}\" rel=\"noopener\" target=\"_blank\">Section 15-5-150</a> lets a plaintiff who doesn't live in South Carolina sue a corporation formed in another state when the cause of action arose here. Uber and Lyft are both Delaware corporations, according to their SEC filings. A crash on a Charleston street meets that test.</p>"
+         "<p>Why spell this out? Section 15-5-150 limits when a nonresident can sue an out-of-state company in South Carolina at all. The crash location is what opens the door for a visitor. The right defendants and the right court still depend on who did what, so treat this as a starting point.</p>"
+         "<h3>Which County Courthouse Hears the Case</h3>"
+         "<p>Section 15-7-30 sets venue. A case against a South Carolina driver goes where the driver lived when the crash happened or where most of the conduct occurred. A foreign corporation authorized to do business in South Carolina can be sued where most of the conduct occurred or at its principal place of business in the state. With more than one defendant, subsection (B) allows any county that works for one of them.</p>"
+         "<p>For a Charleston crash, that tends to leave a short list.</p>"
+         "<ul><li>A crash on the peninsula or in West Ashley points to the Charleston County Courthouse at 100 Broad Street, in the Ninth Judicial Circuit.</li><li>A crash on Daniel Island can point to Berkeley County. The island is part of the City of Charleston, but it sits in Berkeley County, which shares that circuit.</li><li>A driver who lives in Dorchester or Berkeley County can also be sued in the county where they live.</li></ul>"
+         "<p>The firm's <a href=\"[[personal-injury-attorneys-in-charleston-county/charleston-personal-injury-lawyers]]\">Charleston personal injury lawyers</a> page covers the city's police teams and court details in more depth.</p>"
+         "<h3>Can the Case Move to Federal Court?</h3>"
+         "<p>Defendants sometimes try. Under 28 U.S.C. § 1332(a), federal district courts hear cases between citizens of different states when more than $75,000 is at stake. A visitor suing out-of-state companies can look like that kind of case at first glance. Two rules decide what actually happens, and both turn on the defendants' citizenship. Here is how each rule works in a rideshare case.</p>"
+         "<h4>How the Companies Count for Citizenship</h4>"
+         "<p>Section 1332(c)(1) treats a corporation as a citizen of the state where it was incorporated and the state of its principal place of business. Uber and Lyft both list Delaware incorporation and San Francisco business addresses in their SEC filings. A rider from California suing one of them would not be suing a citizen of a different state. A rider from Ohio would.</p>"
+         "<h4>The Forum-Defendant Rule</h4>"
+         "<p>Even a diverse case may stay in state court. Under 28 U.S.C. § 1441(b)(2), a case removable only on diversity can't be removed if any properly joined and served defendant is a citizen of the state where it was filed. A rideshare driver who lives in South Carolina is often that defendant. Timing and service can still change the answer, so have a lawyer watch the docket.</p>"
+         "<h2>Can Your Lawyer Back Home Take Over a South Carolina Rideshare Case?</h2>"
+         "<p>Not alone. Rule 404 of the South Carolina Appellate Court Rules covers lawyers licensed in other states. Such a lawyer can appear here only after a written motion to be admitted for that one case. A regular member of the South Carolina Bar in good standing has to be associated as attorney of record. The application goes to the Office of Bar Admissions with a $250 fee.</p>"
+         "<p>The local lawyer isn't there for decoration. Rule 404(i) says the South Carolina attorney of record must be ready to go forward with the case. That lawyer must also sign every paper filed later and attend every later proceeding unless the court excuses them. So the South Carolina side of the team does real work either way.</p>"
+         "<p>That leaves a practical choice. Some riders keep a hometown lawyer they trust and add South Carolina counsel. Others hire a firm here from day one, since that firm has to sign and show up anyway. Which setup fits depends on your case and on who you want answering your calls.</p>"
+         "<h2>What You Can Handle From Home and When a Trip Back Comes Up</h2>"
+         "<p>More than you might think. Treatment can happen with your own doctors, and your lawyer can request those records from wherever they sit. Most early paperwork moves by mail, email or phone. A Charleston case can run for months while you go back to work, school and normal life a few states away. Your case may add tasks, but the core of it rarely needs you in a Charleston room.</p>"
+         "<p>Here is what riders can usually do without leaving home.</p>"
+         "<ul><li>Get care from your own doctors and keep every bill, visit summary and pharmacy receipt.</li><li>Sign the medical record releases and intake forms your lawyer sends.</li><li>Answer written discovery questions with your lawyer's help by phone.</li><li>Give a deposition by phone if the parties agree in writing or the court orders it.</li></ul>"
+         "<h3>Getting the Crash Report From Out of State</h3>"
+         "<p>Two copies exist, and you can reach both from home. If a Charleston officer worked the crash, the city's FAQ says you can call or visit the police Records Office at 180 Lockwood Boulevard. A police report costs $5, and staff ask for a state-issued ID plus the date, time and location. SCDMV sells the state's copy for $10 on Form FR-50. Its collision report page warns that drivers with an out-of-state license may not be able to order online. The form can still go by mail with a check or money order.</p>"
+         "<h3>Depositions by Phone</h3>"
+         "<p>Rule 30(b)(7) of the South Carolina Rules of Civil Procedure allows a deposition by telephone. The parties must stipulate in writing, or the court must order it on motion. The rule treats the deposition as taken where you answer. It also requires the notary to be in the same place as you during the testimony. So a phone deposition from home still means a notary in the room, and your lawyer can arrange one near you.</p>"
+         "<h3>Mediation Without a Plane Ticket</h3>"
+         "<p>Expect mediation. ADR Rule 3(a) makes civil actions filed in circuit court subject to court-ordered mediation, with listed exceptions. Rule 5(f) sets the conference within 300 days of filing, and the case can't go on the trial roster until proof of ADR is filed. Rule 5(a) puts the conference in the county where the case was filed unless the parties and the neutral pick another site. In-person attendance is the default, but the rules allow video in the right conditions.</p>"
+         "<h4>Who Has to Attend Under Rule 6(b)</h4>"
+         "<p>Rule 6(b) lists the people who must physically attend a mediation settlement conference. That list holds unless the mediator and all parties agree otherwise. The circuit's Chief Judge for Administrative Purposes can also order or approve a change. Two groups on the list matter most to a rider who lives far away.</p>"
+         "<h5>You and Your Lawyer</h5>"
+         "<p>Every individual party has to attend, and so does each party's counsel of record. For an out-of-state rider, that means you, unless an exception applies. Your South Carolina lawyer attends either way, which matches what Rule 404(i) already requires of local counsel.</p>"
+         "<h5>The Insurance Decision Maker</h5>"
+         "<p>For an insured party facing a claim, Rule 6(b)(4) requires an insurance representative with full authority to settle. That person can't be the carrier's outside counsel. In a rideshare case, the money often sits with the rideshare company's insurer. This rule puts someone who can say yes at the table.</p>"
+         "<h4>Joining by Video Under Rule 5(h)</h4>"
+         f"<p>Under <a href=\"{ADR_RULE_5}\" rel=\"noopener\" target=\"_blank\">ADR Rule 5(h)</a>, a mediation can run by online dispute resolution in whole or in part unless a party objects. People required to attend physically may join online if the neutral and all parties agree. The Chief Judge for Administrative Purposes can also order or approve it. The mediator controls the use of video at every stage, so raise the request early.</p>"
+         "<h3>When You May Need to Come Back</h3>"
+         "<p>Trial is the stage most likely to bring you back to Charleston. If the case doesn't settle, plan on testifying in person, and expect your lawyer to share the date well ahead. A settlement can end the case sooner, but no lawyer can promise when or whether one comes. Ask your lawyer whether any hearing before trial needs you there, too.</p>"
+         "<h2>Deadlines That Keep Running After You Leave Charleston</h2>"
+         "<p>Going home doesn't pause anything. Section 15-3-530(5) gives three years to sue for an injury to the person. Living in another state doesn't change that number. Medical visits, insurance calls and a return to work can eat those months faster than you expect.</p>"
+         "<p>A few dates deserve a spot on your calendar now.</p>"
+         "<ul><li>Most injury lawsuits from a South Carolina crash face the three-year limit in Section 15-3-530(5).</li><li>A claim against a state agency or political subdivision falls under the Tort Claims Act. Section 15-78-110 sets two years, or three if a verified claim is filed first.</li><li>A rider under 18 gets extra time under Section 15-3-40, but the extension can't run more than one year past the 18th birthday.</li><li>Your own policy back home may require prompt notice, so read its conditions section this week.</li></ul>"
+         "<p>These are general rules. The exact date for your case depends on facts like who owned the other vehicle and who was driving it. Ask a lawyer to confirm the deadline in writing.</p>"
+         "<h2>Questions Visitors Ask After a Charleston Uber or Lyft Crash</h2>"
+         "<p>These questions come up on almost every call from a rider who has already flown home. The short answers below are a starting point. Each one can change with the facts, so treat them as general information rather than advice for your case.</p>"
+         "<p>If your question isn't here, write it down before you call. A short list keeps the first conversation focused. It also helps when you are dealing with a new doctor, an adjuster and a job back home all at once.</p>"
+         "<h3>Does It Matter Where I Booked the Ride?</h3>"
+         "<p>Not for the insurance tiers. Section 58-23-1630 ties coverage to what the driver was doing, logged on or on a prearranged ride. Your phone's area code and your account address don't change those limits.</p>"
+         "<h3>What if the Rideshare Driver Also Lives Out of State?</h3>"
+         "<p>The case can still be filed here. Section 15-7-30(D) lets a suit against a nonresident driver go to the county where most of the conduct happened. For a downtown crash, that means Charleston County.</p>"
+         "<h3>Does an Airport Pickup Change Anything?</h3>"
+         "<p>Charleston International Airport sends Uber and Lyft riders to a covered shelter in Zones 1, 2 or 3, across both roadways from baggage claim. A crash after that pickup follows the same rideshare insurance rules as any other trip. A rider hit on foot while crossing to the shelter may have a claim against a different driver and insurer.</p>"
+         "<h3>Do I Have to See a South Carolina Doctor Before I Leave?</h3>"
+         "<p>No rule requires it. Prompt care anywhere creates a record that ties your injuries to the crash. Get seen where you can, then keep every record from your doctors back home.</p>"
+         "<h2>Reach a Charleston Rideshare Accident Lawyer Without a Trip Back</h2>"
+         "<p>Back home with a sore neck and a stack of South Carolina paperwork? A Charleston rideshare accident lawyer at Frost Law Group can start your Uber or Lyft claim by phone and handle the court work here. That includes the venue choice, the mediation logistics and the local signatures Rule 404 requires.</p>"
+         "<p>Call Frost First at " + TEL + " for a free consultation. The office at 128 Linwood Lane in Summerville is available 24/7, so a time difference won't get in the way.</p>"
+         "<p>Have your trip receipt, the officer's card or case number and your insurance declarations page nearby when you call. Every case turns on its own facts. If you would rather write than call, send the details through the firm's <a href=\"[[contact]]\">contact page</a>.</p>"
+     ),
+     sources=[("S.C. Code § 58-23-1610 and § 58-23-1630 (transportation network company insurance)", CODE_58_23, False),
+              ("S.C. Code § 15-5-150 (suits against foreign corporations)", CODE_15_5_LINK, False),
+              ("S.C. Code § 15-7-30 (venue)", CODE_15_7, False),
+              ("S.C. Code § 15-3-530 and § 15-3-40 (filing deadlines and minors)", CODE_15_3, False),
+              ("S.C. Code § 15-78-110 (Tort Claims Act deadline)", CODE_15_78, False),
+              ("28 U.S.C. § 1332 (diversity jurisdiction)", USC_1332, False),
+              ("28 U.S.C. § 1441 (removal and the forum-defendant rule)", USC_1441, False),
+              ("SCACR Rule 404 (lawyers admitted pro hac vice)", SCACR_404, False),
+              ("SCRCP Rule 30 (depositions, including by telephone)", SCRCP_30, False),
+              ("SC ADR Rule 3 (cases subject to mediation)", ADR_RULE_3, False),
+              ("SC ADR Rule 5 (mediation conferences and online dispute resolution)", ADR_RULE_5, False),
+              ("SC ADR Rule 6 (who must attend mediation)", ADR_RULE_6, False),
+              ("Boone v. Boone, 345 S.C. 8 (2001)", BOONE, False),
+              ("Nelson v. Concrete Supply Co., 303 S.C. 243 (1991)", NELSON, False),
+              ("SEC EDGAR, Uber Technologies, Inc. company filings", SEC_UBER, False),
+              ("SEC EDGAR, Lyft, Inc. company filings", SEC_LYFT, False),
+              ("Charleston International Airport, ground transportation", CHS_GROUND, False),
+              ("City of Charleston, police report requests", CPD_REPORTS_FAQ, False),
+              ("SCDMV, collision reports", DMV_REPORTS, False),
+              ("City of Charleston, Daniel Island neighborhood spotlight", DANIEL_ISLAND, False),
+              ("S.C. Judicial Branch, Charleston County courthouse", SCCOURTS_CHARLESTON, False),
+              ("S.C. Judicial Branch, Berkeley County courthouse", SCCOURTS_BERKELEY, False)],
+     related=[RIDEP, RIDEP + "/uber-accident-lawyers-in-summerville", RIDEP + "/lyft-accident-lawyers-in-summerville",
+              CHS + "/charleston-personal-injury-lawyers", "can-a-ladson-rideshare-accident-lawyer-sue-uber-or-lyft-in-court"])
+faq_ld(p19, 'Questions Visitors Ask After a Charleston Uber or Lyft Crash')
