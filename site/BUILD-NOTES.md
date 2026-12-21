@@ -231,7 +231,7 @@ Daylin asked for a final visual, SEO and launch-readiness pass before launch. Ev
 
 ## Blog cover images
 
-All eighteen blog covers are licensed Canva stock photos, placed in copies of Canva template DAHS3fxddsA and exported as 1920x1080 JPGs with no text, logos, plates or AI provenance data. The caption, which is also the alt text, describes what the photo shows. A post's hero image is also its social card and BlogPosting image. The post hero crops the cover to 4:3 on desktop and 16:10 on phones, and the cards show it at 16:9, so each subject sits near the center. Do not reuse these stock photos on another post or page.
+All nineteen blog covers are licensed Canva stock photos, placed in copies of Canva template DAHS3fxddsA and exported as 1920x1080 JPGs with no text, logos, plates or AI provenance data. The caption, which is also the alt text, describes what the photo shows. A post's hero image is also its social card and BlogPosting image. The post hero crops the cover to 4:3 on desktop and 16:10 on phones, and the cards show it at 16:9, so each subject sits near the center. Do not reuse these stock photos on another post or page.
 
 The October posts' files are named for each post's final CTA heading. The four September posts have no CTA heading, so their files are named for the post's slug and then the subject. The September covers replaced generated illustrations on October 8, 2026. The Goose Creek motorcycle cover, a wrecked scooter (MADAaSpIXVg), became a parked sport motorcycle on a palm-lined plaza (MAHBjhWn0Ug) the same day, the photo Daylin picked. Its file name stayed the same, so anyone who viewed it on the Vercel production URL may need a hard refresh to see the new one, since `/assets/` files are cached for a year.
 
@@ -255,6 +255,7 @@ The October posts' files are named for each post's final CTA heading. The four S
 | Goose Creek slip and fall on federal property | `call-a-goose-creek-slip-and-fall-lawyer-before-the-federal-deadline-runs.jpg` | MAGdKDGNr-I | DAHcbqLG1KM |
 | North Charleston car crashes, going after the owner of a borrowed car | `talk-to-a-north-charleston-car-accident-lawyer-about-the-owners-policy.jpg` | MAG9J7rpjkM | DAHdEWIbE4s |
 | Ladson truck crashes, getting the dash cam video before it is erased | `talk-to-a-ladson-truck-accident-lawyer-before-the-video-is-gone.jpg` | MAFEqVUJzZQ | DAHduULvW0o |
+| Charleston rideshare crashes, handling the claim after you go home | `reach-a-charleston-rideshare-accident-lawyer-without-a-trip-back.jpg` | Not recorded | DAHeYJpNCNs |
 
 ### Photos inside a post
 
@@ -283,10 +284,15 @@ A post can carry a photo under any H2. `images.json` lists them under the post's
 | North Charleston car crashes, going after the owner of a borrowed car | Under H2 5 | `north-charleston-car-accident-lawyer-traveler-with-rolling-suitcase-beside-dark-car.jpg` | MAEEnLJXOyM | DAHdEdI2Paw |
 | Ladson truck crashes, getting the dash cam video before it is erased | Under H2 3 | `ladson-truck-accident-lawyer-red-and-blue-lights-on-patrol-car-roof.jpg` | MAFaEIve50g | DAHduVRXiPI |
 | Ladson truck crashes, getting the dash cam video before it is erased | Under H2 4 | `ladson-truck-accident-lawyer-traffic-camera-on-pole-against-gray-sky.jpg` | MAG_NjZ6J9Y | DAHduX51YKY |
+| Charleston rideshare crashes, handling the claim after you go home | Under H2 2 | `charleston-rideshare-accident-lawyer-older-man-reading-printed-page-on-gray-sofa.jpg` | Not recorded | DAHeYEFnt2g |
+| Charleston rideshare crashes, handling the claim after you go home | Under H2 3 | `charleston-rideshare-accident-lawyer-aerial-view-of-downtown-rooftops-and-steeples-at-sunset.jpg` | Not recorded | DAHeYF0u_wM |
+| Charleston rideshare crashes, handling the claim after you go home | Under H2 5 | `charleston-rideshare-accident-lawyer-person-on-video-call-at-laptop-on-wooden-table.jpg` | Not recorded | DAHeYJUV7vw |
 
 The December 7, 2026 post is the first whose draft arrived with its photos already made. The Google Doc carried the cover and three in-article photos, each a 1920x1080 export of its own Canva design, and each design holds the photo's alt text. The site uses those four alt texts word for word. The cover went in as exported. The three in-article photos were scaled to 1200x675 to match the others, and none carries AI provenance data.
 
 The December 14, 2026 Ladson truck post arrived the same way. Its Google Doc carried the cover and two in-article photos, set above H2s 3 and 4, each with alt text that matches its Canva design word for word, and the site uses those three alt texts as written. The cover went in as exported at 1920x1080, and the two in-article photos were scaled to 1200x675. None carries AI provenance data. A fourth design made for the post, DAHduSjgtKU (a semi truck at sunset, MAHWdGUbvmU), is not in the Doc, so the site does not use it.
+
+The December 21, 2026 Charleston rideshare post arrived the same way. Its Google Doc carried the cover and three in-article photos, set above H2s 2, 3 and 5, each a 1920x1080 export with alt text set in the Doc, and the site uses those four alt texts as written. The four Canva designs are titled "Frost 12.21 Reach a Charleston Rideshare Accident Lawyer Without a Trip Back" (featured, 2, 3 and 4), and the in-article rows above pair designs 2, 3 and 4 with the Doc's photos in order. Canva's design reader returned no element data for them, so their stock photo IDs are not recorded. The cover went in as exported, and the three in-article photos were scaled to 1200x675. None carries AI provenance data. Two draft lines broke the build's hard checks and were reworded: "A rider from Georgia would" became "A rider from Ohio would", and "a certificate of authority" became "authorized to do business in South Carolina".
 
 ## PPC landing pages (October 14)
 
