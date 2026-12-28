@@ -89,4 +89,8 @@ META = {
     # keyphrase | CTA form.
     "can-a-charleston-rideshare-accident-lawyer-handle-your-claim-after-you-go-home": ("Charleston Rideshare Accident Lawyer | Start From Home",
         "Hurt in a Charleston Uber or Lyft and already home? See how a Charleston rideshare accident lawyer can handle your claim from afar. Call Frost First today."),
+    # December 28, 2026 post. The title and description are the draft's own metadata, and the title is in the
+    # keyphrase | CTA form.
+    "what-can-a-north-charleston-wrongful-death-lawyer-request-from-the-coroner-after-a-fatal-crash": ("North Charleston Wrongful Death Lawyer | Get Answers",
+        "Lost someone in a crash? A North Charleston wrongful death lawyer can help your family request the coroner and autopsy reports. Talk with Frost Law Group."),
 }
