@@ -2176,3 +2176,144 @@ p19 = post(hero_image='reach-a-charleston-rideshare-accident-lawyer-without-a-tr
      related=[RIDEP, RIDEP + "/uber-accident-lawyers-in-summerville", RIDEP + "/lyft-accident-lawyers-in-summerville",
               CHS + "/charleston-personal-injury-lawyers", "can-a-ladson-rideshare-accident-lawyer-sue-uber-or-lyft-in-court"])
 faq_ld(p19, 'Questions Visitors Ask After a Charleston Uber or Lyft Crash')
+
+# ----------------------------------------------------------------------------- 20. North Charleston wrongful death, the coroner's records
+# December 28, 2026 draft from Legal Leads Group. Same conversion as the earlier posts: the office number in the site's
+# tel format replaced the draft's two phone links, its three site URLs became internal links, and its metadata block
+# stays out of the page copy. The title and description are the draft's own. The draft's Google Doc carried its own
+# photos, the cover and one each above H2s 3, 7 and 8, with alt text set in the Doc. The cover's alt text is
+# hero_caption, and the three in-article photos are listed in images.json under this post's slug. Two house rules
+# changed the draft's words: "death certificate" is "death record", as on the wrongful death pages, because the Rule
+# 7.4 word check stops the build on it, and "at your first meeting" is "when you first talk with your lawyer". The
+# statutes, court rules, opinions, coroner reports, news stories and Census list below were checked on December 28, and
+# every claim in the draft matched its source.
+CHS_CORONER_RECORDS = "https://www.charlestoncounty.gov/departments/coroner/record-request.php"
+CHS_CORONER_SHEET = "https://www.charlestoncounty.gov/departments/coroner/files/Information-sheet.pdf"
+CHS_CORONER_2025 = "https://www.charlestoncounty.gov/departments/coroner/files/annual-report-archive/2025-Charleston-County-Annual-Report.pdf"
+LIVE5_DORCH_CORONER = "https://www.live5news.com/2026/09/23/dorchester-county-opens-first-building-solely-coroners-office/"
+LIVE5_DORCH_ADDRESS = "https://www.live5news.com/2026/09/20/dorchester-county-open-first-coroners-office-building/"
+BERK_CORONER_2024 = "https://berkeleycountysc.gov/wp-content/uploads/docs/2024-Berkeley-County-Coroners-Offfice-Annual-Repo.pdf"
+CENSUS_SC_PLACES = "https://www2.census.gov/geo/docs/reference/codes/files/st45_sc_places.txt"
+CODE_17_5 = "https://www.scstatehouse.gov/code/t17c005"
+CODE_17_7 = "https://www.scstatehouse.gov/code/t17c007"
+CODE_32_8 = "https://www.scstatehouse.gov/code/t32c008"
+CODE_44_43 = "https://www.scstatehouse.gov/code/t44c043"
+CODE_44_63 = "https://www.scstatehouse.gov/code/t44c063"
+PERRY = "https://www.sccourts.org/media/opinions/HTMLFiles/SC/27419.pdf"
+SCRE_803 = "https://www.sccourts.org/resources/judicial-community/court-rules/evidence/rule-803/"
+
+p20 = post(hero_image='ask-a-north-charleston-wrongful-death-lawyer-to-handle-the-records-request.jpg',
+     hero_caption="Two people holding hands across a wooden table with a coffee cup nearby",
+     category='Wrongful death', date='2026-12-28', modified='2026-12-28',
+     title='North Charleston Wrongful Death Lawyer | Get Answers',
+     description="Lost someone in a crash? A North Charleston wrongful death lawyer can help your family request the coroner and autopsy reports. Talk with Frost Law Group.",
+     h1="What Can a North Charleston Wrongful Death Lawyer Request From the Coroner After a Fatal Crash?",
+     summary="Which coroner's records a family can request after a fatal crash, who has to ask for them, which county holds the file and how long the reports take.",
+     body=(
+         "<p>A North Charleston wrongful death lawyer can help your family request the coroner's report, the autopsy report with its toxicology results and any autopsy photos. South Carolina treats an autopsy report as a private medical record, so that request runs through the next of kin. Charleston County gives legal next of kin both reports at no charge.</p>"
+         "<p>If you're reading this in the first weeks after a death, we're sorry. Nobody should have to learn how a coroner's office works while planning a funeral. These records answer a hard question, which is what physically happened to the person you lost. They can also give a civil claim some of its earliest proof. Frost Law Group is a husband-and-wife firm in Summerville, and Jack Frost spent 14 years in law enforcement with the Summerville Police Department and the Charleston County Sheriff's Office.</p>"
+         "<p>You don't have to make these calls yourself. Call Frost Law Group at " + TEL + " for a free consultation, any hour, and ask which records to request first.</p>"
+         "<h2>Which Records Does the Charleston County Coroner Keep?</h2>"
+         f"<p>Three kinds, according to the county's <a href=\"{CHS_CORONER_RECORDS}\" rel=\"noopener\" target=\"_blank\">coroner records request page</a>. You can ask for a Coroner's Report, an Autopsy Report or the Full Investigative File. The firm's page for <a href=\"[[wrongful-death-attorneys-in-summerville]]\">wrongful death attorneys in Summerville</a> explains the claim itself, so this article stays with the records.</p>"
+         "<p>The office is at 4000 Salt Pointe Parkway in North Charleston. Here is what the county says about each record.</p>"
+         "<ul><li>The Coroner's Report costs $50, and legal next of kin pay nothing. It is the only one of the three that the public can get under the Freedom of Information Act.</li><li>The Autopsy Report has a posted $150 fee that the county waives for legal next of kin. The request form says those relatives are the only people who can receive it.</li><li>The Full Investigative File has no posted price, and the page asks you to describe what you need from it.</li></ul>"
+         "<p>Don't pay for a copy you can have for free. State your relationship on the form, and ask about the fee before you send money.</p>"
+         "<h3>Why the Autopsy Report Stays Private</h3>"
+         "<p>South Carolina's highest court settled this in 2014. In Perry v. Bullock, 409 S.C. 137, the S.C. Supreme Court held that an autopsy report is a medical record and exempt from a public records request. A newspaper reporter had asked the Sumter County coroner for one. That ruling protects your family from strangers. It also means a cousin or a close friend may be turned away.</p>"
+         "<h3>Autopsy Photos and Recordings Have Their Own Rule</h3>"
+         "<p>Section 17-5-535 of the S.C. Code controls photos, video and audio from an autopsy. Parents, children and a surviving spouse are among the people allowed to see them, along with the estate's personal representative. So are the parties to a civil suit over the death, their attorneys and witnesses those attorneys consult. Sharing the images outside that list is a misdemeanor, and each violation carries a fine of $5,000 to $50,000. Please don't text or post them, even to a relative who asks.</p>"
+         "<h2>Which Coroner Has the File When the Crash and the Hospital Are in Different Counties?</h2>"
+         f"<p>The coroner for the county where the injury happened. <a href=\"{CODE_17_7}\" rel=\"noopener\" target=\"_blank\">Section 17-7-70</a> of the S.C. Code covers a person who is injured in one county and taken to another for medical care. The first county's coroner has jurisdiction. So the death can happen at a Charleston hospital while the file belongs to a different office.</p>"
+         "<p>That matters here, because Census Bureau records place parts of North Charleston in Charleston, Dorchester and Berkeley counties. Picture a driver hurt on the Dorchester County side and taken to the Medical University of South Carolina, or MUSC, in downtown Charleston. If he dies there, Section 17-7-70 points to the Dorchester County coroner. A form sent to Charleston County would likely cost the family time and turn up nothing.</p>"
+         "<h3>Patients Brought to MUSC From Another County</h3>"
+         "<p>Charleston County's own request page warns about this. It says the coroner's office isn't affiliated with MUSC, and it sends families of patients brought from another county to that county's coroner. Its 2025 annual report lists 96 deaths reported to the office that belonged to a different county. Not sure where the crash was? Check the location on the police report.</p>"
+         "<h3>Where to Ask Outside Charleston County</h3>"
+         "<p>Two neighboring offices may hold the file for a North Charleston crash, and each handles its own requests. Call before you send anything. Give the crash location, the date and the hospital, because the hospital alone can point you to the wrong county. Then ask whether the case is theirs, what copies cost and how next of kin should request them.</p>"
+         "<h4>Dorchester County Coroner</h4>"
+         "<p>This office moved into its own building at 823 West Fifth North Street in Summerville in September 2026. Live 5 News reported that the building has the county's first autopsy suite and private areas for grieving families. Officials told the station they expect faster investigations and final reports.</p>"
+         "<h4>Berkeley County Coroner</h4>"
+         "<p>The Berkeley County office is at 102 Gulledge Street in Moncks Corner. Its 2024 annual report says full autopsies were done under contract at MUSC, 180 of them that year. An exam performed in Charleston can still belong to Berkeley County's file. Ask the Berkeley office for the report, not the hospital.</p>"
+         "<h2>What Blood Testing Does South Carolina Law Require After a Deadly Crash?</h2>"
+         "<p>Section 17-7-80 of the S.C. Code requires the coroner to take blood or other fluids from certain people killed in a motor vehicle accident. It covers any driver, and any pedestrian who is 16 or older, who dies within four hours of the crash. The samples are tested for alcohol and drugs. They go to the South Carolina Law Enforcement Division, called SLED, within five days after the accident.</p>"
+         "<p>Passengers aren't on that list. Neither is a driver who dies at the hospital the next day. A coroner may still order testing in those cases, and Charleston County's annual report describes sending samples to NMS Labs or SLED. Ask whether testing was done, on whom and by which lab.</p>"
+         "<p>People who survived the same crash have claims of their own. The firm's <a href=\"[[personal-injury-attorneys-in-charleston-county/north-charleston-personal-injury-lawyers]]\">North Charleston personal injury lawyers</a> page covers those, and their blood tests sit in hospital or police records instead of the coroner's file.</p>"
+         "<h3>When the Other Driver Also Died</h3>"
+         "<p>Section 17-7-80 can apply to that driver too, so a test may exist. That can matter if you suspect drunk or drugged driving. Getting it is harder, because the autopsy report belongs to another grieving family, and Charleston County releases one only to next of kin. Your lawyer may need a lawsuit and a court order to reach it. Bring it up when you first talk with your lawyer.</p>"
+         "<h3>When a Result Raises Questions About Your Loved One</h3>"
+         "<p>This is news no family wants. A positive test doesn't end a claim by itself. Under Nelson v. Concrete Supply Co., a 1991 S.C. Supreme Court decision, a claim can go forward when the injured person's fault isn't greater than the defendants' combined fault. The weight of any result depends on the rest of the evidence. Have a lawyer read the full report before anyone in the family discusses it with an insurance company.</p>"
+         "<h2>How a North Charleston Wrongful Death Lawyer Gets the Records Released</h2>"
+         "<p>The form is short. Showing the office that the right person is asking takes more care, so a lawyer usually begins there. Charleston County releases an autopsy report only to legal next of kin. Ask each office what written permission it accepts from a family's attorney, because the answer can differ by county.</p>"
+         "<p>Charleston County's online form asks for these details.</p>"
+         "<ul><li>It asks for your contact details and your relationship to the person who died.</li><li>You enter that person's name with the date or year of birth and the date or year of death.</li><li>The form needs the address or place where the death happened.</li><li>You choose the record type and write a short description of the event.</li></ul>"
+         "<p>Keep a copy of what you send. If an office says no, ask for the reason in writing. Your lawyer can then see whether the problem is a missing signature, the wrong county or a rule that takes a court order.</p>"
+         "<h3>Next of Kin and Personal Representative Can Be Two Different People</h3>"
+         "<p>Families often assume these are one role. Legal next of kin can receive the autopsy report. Section 15-51-20 says a wrongful death lawsuit must be brought by or in the name of the estate's executor or administrator. Lawyers call that person the personal representative. It could be a brother, while the next of kin is a wife or a grown daughter. Both people should talk with the lawyer early, before a missing signature slows anything down.</p>"
+         "<h3>Hospital Records Need a Separate Request</h3>"
+         "<p>The coroner's file and the hospital chart are different things. If your loved one was treated before the death, the medical records come from the hospital. Federal privacy rule 45 C.F.R. § 164.502(g)(4) tells hospitals to treat an executor or administrator as the patient's personal representative. That person can sign for the emergency room notes, the scans and the bills.</p>"
+         "<h2>How Long Do the Reports Take, and Can a Claim Start Before They Arrive?</h2>"
+         "<p>Charleston County's information sheet for families says an autopsy report typically takes about six to eight weeks, because lab testing has to finish first. A deputy coroner then contacts the family and sends a copy by mail or email. A claim doesn't have to wait for that. Damaged cars get sold and video gets recorded over while a lab is still working. Your lawyer can go after both kinds of proof, and the insurance details, in those same weeks.</p>"
+         "<p>The death record may say the cause is pending. Section 17-5-560 allows that when the medical findings aren't ready, and the coroner sends the cause to the registrar once it's known. The county's sheet says a pending record still lets a family move ahead with final arrangements and begin other legal steps.</p>"
+         "<p>One date keeps running no matter what the lab does. Section 15-3-530(6) generally gives three years from the death to file a wrongful death lawsuit. A crash with a city, county or state vehicle can bring a shorter deadline. Which date applies depends on who was involved and which claims you bring, so have a lawyer confirm yours before a slow report uses it up.</p>"
+         "<h2>What if No Autopsy Was Done or the Family Has Doubts?</h2>"
+         "<p>You still have records to request, and you may have the right to a private exam. The standards in Charleston County's 2025 annual report call for an autopsy when a death is due to a motor vehicle collision. The same report describes cases where no pathologist examines the body. Ask the office which type of exam was done and who decided.</p>"
+         "<p>A full autopsy gives your lawyer one detailed document to work from. Without one, the same facts have to come from the hospital chart, the scene photos and the people who treated your loved one.</p>"
+         "<h3>When Hospital Records Take the Place of an Exam</h3>"
+         "<p>This can happen when someone lived for a while after the crash. The county's annual report says a records review may be used after a hospital stay or when the fatal injuries are already well documented. It counted 72 records reviews of all kinds in 2025. If that's your situation, the hospital chart becomes the main medical proof. Request it first.</p>"
+         "<h3>Asking for a Private Autopsy</h3>"
+         "<p>State law lets a family arrange an exam of its own. Section 44-43-730 covers patients who die in a hospital. The hospital must tell the person who can consent, in writing, about the right to an autopsy. The same law says any charge is paid by a private source, which can mean the family. Whether a private exam would add anything depends on what the coroner already did, so ask a lawyer before you pay for one.</p>"
+         "<h4>Who Can Give Consent</h4>"
+         "<p>The surviving spouse usually comes first under Section 44-43-710. Section 44-43-720 adds that consent has to be informed, on a witnessed written form, after a face-to-face talk with a physician. A recorded phone call can work if the person can't be there. Two family situations can change the answer.</p>"
+         "<h5>When Spouses Lived Apart</h5>"
+         "<p>If the couple was living apart at the time of death, consent may come from someone else. Section 44-43-710 looks to whichever next of kin takes custody of the body for burial. The same rule applies when there is no surviving spouse.</p>"
+         "<h5>When Relatives Disagree</h5>"
+         "<p>One written objection can stop a private autopsy. The exam can't go forward if another next of kin objects in writing, before it starts, to the person who would perform it. Talk as a family first if you can. A hard conversation now may prevent a longer fight later.</p>"
+         "<h4>What Has to Happen Before a Cremation</h4>"
+         "<p>Time is short here. Section 17-5-600 requires a permit from the coroner or medical examiner before a cremation. Section 32-8-340 generally bars cremation during the first 24 hours after a death. If anyone in the family has questions about the cause, raise them before the cremation takes place. No later exam of the body is possible.</p>"
+         "<h2>How to Read the Word Accident on a Coroner's Report</h2>"
+         "<p>That word doesn't clear anyone of blame. Charleston County's 2025 annual report defines an accidental death as one with no evidence that anyone meant to cause harm. That definition doesn't ask who was speeding, texting or drunk. The office put 70 motor vehicle deaths in that category in 2025, up from 62 the year before.</p>"
+         "<p>Cause and manner are two separate lines. The cause is the injury or condition that led to the death. The manner is a category, and Charleston County uses five of them. Accident is one. Homicide is another, and the report says even that word doesn't imply criminal intent. A civil claim asks something else. Section 15-51-10 covers a death caused by another person's wrongful act, neglect or default, and a coroner's category doesn't answer that question.</p>"
+         "<p>When the reports arrive, your lawyer may look for these details first.</p>"
+         "<ul><li>Injury patterns can help show the direction and force of the impact.</li><li>Signs that the person lived for a time after the crash can support a separate survival claim under Section 15-5-90.</li><li>Older health conditions in the report are ones an insurer may point to, so they should be read early.</li></ul>"
+         "<p>Bring your own questions too. You knew this person. A line about an old injury or a daily medicine may make sense to you and to nobody else in the room.</p>"
+         "<h2>Can the Coroner's Findings Be Used in a South Carolina Civil Case?</h2>"
+         "<p>Some of them can. Rule 803(8) of the South Carolina Rules of Evidence makes room for public records of things an agency observed and had a duty to report. The same rule keeps out investigative notes that contain opinions, judgments or conclusions. A lab number may therefore be treated differently from a written opinion about how the crash caused the death.</p>"
+         "<p>The doctor who did the exam may need to testify about what the injuries mean. Rule 803(9) separately covers vital statistics records, which include deaths reported to a public office. A judge decides how each document fits, so ask your lawyer which pages a jury might see and which ones need a live witness.</p>"
+         "<h2>Smaller Questions Families Ask About Coroner Records</h2>"
+         "<p>These questions may look smaller than the ones above, but they can still keep you up at night. The answers are general information, and the facts of your case can change them. If yours isn't here, write it down and ask us when you call.</p>"
+         "<h3>Can a Family Refuse an Autopsy?</h3>"
+         "<p>Not if the coroner decides one is needed. Charleston County's information sheet says the office doesn't need permission, but it tries to explain the choice and reach an agreement with the family. If your faith or customs raise a concern, tell the deputy coroner right away.</p>"
+         "<h3>Who Can Get a Copy of the Death Record?</h3>"
+         "<p>Section 44-63-84 allows copies for family members and their legal representatives. Other people may get one if they need it to settle a personal or property right. The county says you can order copies through the funeral home or from Vital Records in North Charleston.</p>"
+         "<h3>What Happens to the Clothing, Phone or Helmet?</h3>"
+         "<p>The county's sheet says personal items go to the funeral home with your loved one, unless they're held as evidence. Keep anything from the crash exactly as you receive it. Don't wash, repair or reset it before a lawyer sees it.</p>"
+         "<h3>Do I Have to Look at the Autopsy Photos?</h3>"
+         "<p>No. Section 17-5-535 allows the attorneys in a civil suit and the witnesses they consult to view the images. You can leave that part to them, and nobody should make you feel bad about it.</p>"
+         "<h2>Ask a North Charleston Wrongful Death Lawyer to Handle the Records Request</h2>"
+         "<p>You have enough to carry right now. A North Charleston wrongful death lawyer at Frost Law Group can work out which coroner has the file and help the right relative sign for it. We'll read the reports before you have to.</p>"
+         "<p>Call Frost First at " + TEL + " for a free consultation. The firm is available 24/7 from its office at 128 Linwood Lane in Summerville, and you'll work directly with an attorney.</p>"
+         "<p>Have the person's full name, the date and place of the crash and the name of the hospital nearby if you can. Missing one is fine. If talking feels like too much today, write to us through the firm's <a href=\"[[contact]]\">contact page</a>. No lawyer can promise what a report will say or how a claim will end, but you won't have to sort through it alone.</p>"
+     ),
+     sources=[("Charleston County Coroner, records request", CHS_CORONER_RECORDS, False),
+              ("Charleston County Coroner, information sheet for families", CHS_CORONER_SHEET, False),
+              ("Charleston County Coroner, 2025 annual report", CHS_CORONER_2025, False),
+              ("Live 5 News, Dorchester County opens its coroner's building", LIVE5_DORCH_CORONER, False),
+              ("Live 5 News, address of the new Dorchester County coroner's office", LIVE5_DORCH_ADDRESS, False),
+              ("Berkeley County Coroner, 2024 annual report", BERK_CORONER_2024, False),
+              ("U.S. Census Bureau, South Carolina places by county", CENSUS_SC_PLACES, False),
+              ("S.C. Code §§ 17-5-535, 17-5-560 and 17-5-600 (autopsy images, cause of death and cremation permits)", CODE_17_5, False),
+              ("S.C. Code §§ 17-7-70 and 17-7-80 (coroner jurisdiction and blood testing)", CODE_17_7, False),
+              ("S.C. Code §§ 44-43-710, 44-43-720 and 44-43-730 (autopsy consent)", CODE_44_43, False),
+              ("S.C. Code § 32-8-340 (cremation waiting period)", CODE_32_8, False),
+              ("S.C. Code § 44-63-84 (copies of death records)", CODE_44_63, False),
+              ("S.C. Code §§ 15-51-10 and 15-51-20 (wrongful death)", CODE_15_51, False),
+              ("S.C. Code § 15-5-90 (survival of an injury claim)", CODE_15_5, False),
+              ("S.C. Code § 15-3-530 (filing deadlines)", CODE_15_3, False),
+              ("S.C. Code § 15-78-110 (Tort Claims Act deadline)", CODE_15_78, False),
+              ("SCRE Rule 803 (public records and vital statistics)", SCRE_803, False),
+              ("45 C.F.R. § 164.502 (personal representatives and health records)", CFR_164_502, False),
+              ("Perry v. Bullock, 409 S.C. 137 (2014)", PERRY, False),
+              ("Nelson v. Concrete Supply Co., 303 S.C. 243 (1991)", NELSON, False)],
+     related=[WDP, WDP + "/fatal-car-accident-lawyers-in-summerville", CHS + "/north-charleston-personal-injury-lawyers",
+              WDP + "/what-is-the-statute-of-limitations-for-wrongful-death-in-south-carolina",
+              "who-controls-a-childs-share-after-a-summerville-wrongful-death-lawyer-settles-the-case"])
+faq_ld(p20, 'Smaller Questions Families Ask About Coroner Records')
