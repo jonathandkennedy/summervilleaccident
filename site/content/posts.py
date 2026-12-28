@@ -2184,9 +2184,16 @@ faq_ld(p19, 'Questions Visitors Ask After a Charleston Uber or Lyft Crash')
 # photos, the cover and one each above H2s 3, 7 and 8, with alt text set in the Doc. The cover's alt text is
 # hero_caption, and the three in-article photos are listed in images.json under this post's slug. Two house rules
 # changed the draft's words: "death certificate" is "death record", as on the wrongful death pages, because the Rule
-# 7.4 word check stops the build on it, and "at your first meeting" is "when you first talk with your lawyer".
+# 7.4 word check stops the build on it, and "at your first meeting" is "when you first talk with your lawyer". The
+# statutes, court rules, opinions, coroner reports, news stories and Census list below were checked on December 28, and
+# every claim in the draft matched its source.
 CHS_CORONER_RECORDS = "https://www.charlestoncounty.gov/departments/coroner/record-request.php"
 CHS_CORONER_SHEET = "https://www.charlestoncounty.gov/departments/coroner/files/Information-sheet.pdf"
+CHS_CORONER_2025 = "https://www.charlestoncounty.gov/departments/coroner/files/annual-report-archive/2025-Charleston-County-Annual-Report.pdf"
+LIVE5_DORCH_CORONER = "https://www.live5news.com/2026/09/23/dorchester-county-opens-first-building-solely-coroners-office/"
+LIVE5_DORCH_ADDRESS = "https://www.live5news.com/2026/09/20/dorchester-county-open-first-coroners-office-building/"
+BERK_CORONER_2024 = "https://berkeleycountysc.gov/wp-content/uploads/docs/2024-Berkeley-County-Coroners-Offfice-Annual-Repo.pdf"
+CENSUS_SC_PLACES = "https://www2.census.gov/geo/docs/reference/codes/files/st45_sc_places.txt"
 CODE_17_5 = "https://www.scstatehouse.gov/code/t17c005"
 CODE_17_7 = "https://www.scstatehouse.gov/code/t17c007"
 CODE_32_8 = "https://www.scstatehouse.gov/code/t32c008"
@@ -2288,7 +2295,11 @@ p20 = post(hero_image='ask-a-north-charleston-wrongful-death-lawyer-to-handle-th
      ),
      sources=[("Charleston County Coroner, records request", CHS_CORONER_RECORDS, False),
               ("Charleston County Coroner, information sheet for families", CHS_CORONER_SHEET, False),
-              #MORE
+              ("Charleston County Coroner, 2025 annual report", CHS_CORONER_2025, False),
+              ("Live 5 News, Dorchester County opens its coroner's building", LIVE5_DORCH_CORONER, False),
+              ("Live 5 News, address of the new Dorchester County coroner's office", LIVE5_DORCH_ADDRESS, False),
+              ("Berkeley County Coroner, 2024 annual report", BERK_CORONER_2024, False),
+              ("U.S. Census Bureau, South Carolina places by county", CENSUS_SC_PLACES, False),
               ("S.C. Code §§ 17-5-535, 17-5-560 and 17-5-600 (autopsy images, cause of death and cremation permits)", CODE_17_5, False),
               ("S.C. Code §§ 17-7-70 and 17-7-80 (coroner jurisdiction and blood testing)", CODE_17_7, False),
               ("S.C. Code §§ 44-43-710, 44-43-720 and 44-43-730 (autopsy consent)", CODE_44_43, False),
